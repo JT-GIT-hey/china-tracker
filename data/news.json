@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T17:31:11.559590+00:00",
+  "last_updated": "2026-12-26T21:35:45.078277+00:00",
   "source_counts": {
     "en": 36,
     "zh": 24
@@ -24,59 +24,46 @@
       "icon": "🏛️",
       "color": "#9b6de8",
       "featured": false,
-      "articles": [
-        {
-          "title": "China top legislature to consider AI law proposal at year - end session -- Beijing Review",
-          "url": "http://www.bjreview.com.cn/Latest_Headlines/202612/t20261222_800454423.html",
-          "source": "bjreview.com.cn",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-22T04:00:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "politics"
-        }
-      ]
+      "articles": []
     },
     "military_security": {
       "label": "Military & Security",
       "icon": "⚔️",
       "color": "#e05f5f",
       "featured": false,
-      "articles": [
-        {
-          "title": "Что мешает вернуть разговор Москвы и Вашингтона Гатилов о первопричинах кризиса",
-          "url": "https://runews24.ru/politics/25/12/2026/chto-meshaet-vernut-razgovor-moskvyi-i-vashingtona-gatilov-o-pervoprichinax-krizisa",
-          "source": "runews24.ru",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-25T10:15:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "military_security"
-        },
-        {
-          "title": "Japan approves a record $82 . 8 billion defense budget , ramping up drones and stealth strike",
-          "url": "https://www.thehindu.com/news/international/japan-approves-a-record-828-billion-defense-budget-ramping-up-drones-and-stealth-strike/article71855992.ece",
-          "source": "thehindu.com",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-25T10:15:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "military_security"
-        }
-      ]
+      "articles": []
     },
     "economy": {
       "label": "Economy & Trade",
       "icon": "📈",
       "color": "#3dbd86",
       "featured": false,
-      "articles": []
+      "articles": [
+        {
+          "title": "A Warning for Jensen Huang and TSMC | Watching America",
+          "url": "https://watchingamerica.com/2026/12/24/a-warning-for-jensen-huang-and-tsmc/",
+          "source": "watchingamerica.com",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-24T16:00:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "economy"
+        },
+        {
+          "title": "雁默 ： 明年若打  芯片战 ， 我方的成熟制程芯片  能打  吗 ？ |美国|欧盟|韩国|台积电",
+          "url": "https://www.163.com/dy/article/LEO82EMJ051481US.html",
+          "source": "163.com",
+          "language": "zh",
+          "type": "wire",
+          "published": "2026-12-22T01:15:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "economy"
+        }
+      ]
     },
     "society": {
       "label": "Society & Culture",
@@ -85,12 +72,36 @@
       "featured": false,
       "articles": [
         {
-          "title": "Drum - Tidbit - Post Courier",
-          "url": "https://www.postcourier.com.pg/drum21-12-26/",
-          "source": "postcourier.com.pg",
+          "title": "What 9 Days in December Revealed About America CCP Problem",
+          "url": "https://www.theepochtimes.com/opinion/what-9-days-in-december-revealed-about-americas-ccp-problem-6139404",
+          "source": "theepochtimes.com",
           "language": "en",
           "type": "wire",
-          "published": "2026-12-20T17:45:00+00:00",
+          "published": "2026-12-24T01:15:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "society"
+        },
+        {
+          "title": "an appalling record of human rights abuses ....",
+          "url": "https://yourdemocracy.net/drupal/node/62317",
+          "source": "yourdemocracy.net",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-23T21:15:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "society"
+        },
+        {
+          "title": "Assaults On Tibetan Activists At G20 Raise Concerns Over China Global Reach",
+          "url": "https://www.eurasiareview.com/22122026-assaults-on-tibetan-activists-at-g20-raise-concerns-over-chinas-global-reach/",
+          "source": "eurasiareview.com",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-22T04:00:00+00:00",
           "summary": "",
           "image": "",
           "via": "gdelt",
@@ -110,50 +121,235 @@
       "icon": "🔒",
       "color": "#e07070",
       "featured": false,
-      "articles": [
-        {
-          "title": "Drum - Tidbit - Post Courier",
-          "url": "https://www.postcourier.com.pg/drum21-12-26/",
-          "source": "postcourier.com.pg",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-20T17:45:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "domestic_security"
-        }
-      ]
+      "articles": []
     },
     "bilateral_relations": {
       "label": "Bilateral Relations",
       "icon": "🤝",
       "color": "#6b7de8",
       "featured": false,
-      "articles": [
-        {
-          "title": "Drum - Tidbit - Post Courier",
-          "url": "https://www.postcourier.com.pg/drum21-12-26/",
-          "source": "postcourier.com.pg",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-20T17:45:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "bilateral_relations"
-        }
-      ]
+      "articles": []
     },
     "multilateral": {
       "label": "Multilateral & Int'l Orgs",
       "icon": "🏢",
       "color": "#3ab8a0",
       "featured": false,
-      "articles": []
+      "articles": [
+        {
+          "title": "LUnion européenne conteste les taxes chinoises sur les produits laitiers",
+          "url": "https://www.lafranceagricole.fr/conjoncture-laitiere/article/907787/l-union-europeenne-conteste-les-taxes-chinoises-sur-les-produits-laitiers",
+          "source": "lafranceagricole.fr",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-22T18:15:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "multilateral"
+        }
+      ]
     }
   },
   "latest_rss": [
+    {
+      "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T20:47:28+00:00",
+      "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T20:45:09+00:00",
+      "summary": "Residents of Taiz in southwest Yemen prepared to evacuate on Saturday as fighting around the besieged city intensified.",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T20:26:42+00:00",
+      "summary": "For the second Saturday in a row, Benjamin Netanyahu called his supporters into the streets of Tel Aviv to demonstrate against Israel’s new government.",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-top-photo-SUB-kzvl/26int-israel-protests-top-photo-SUB-kzvl-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T20:22:46+00:00",
+      "summary": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T20:18:06+00:00",
+      "summary": "Mr. Rubio speaking on Pnyx hill, where ancient Athenians held democratic assemblies, with the Parthenon in the background, in Athens on Oct. 7.",
+      "image": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T19:31:34+00:00",
+      "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Can the US block China’s access to AI chips?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T19:04:00+00:00",
+      "summary": "Trump says he will sign a bill tightening export controls.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Mada Masr case puts press freedom on trial in Egypt",
+      "url": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-xml-mrss",
+      "source": "Deutsche Welle",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T18:59:00+00:00",
+      "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "参议员表示中国汽车禁令赋予美国制造商重大责任 乔罗根批中国车更好更便宜",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%8F%82%E8%AE%AE%E5%91%98%E8%A1%A8%E7%A4%BA%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E7%A6%81%E4%BB%A4%E8%B5%8B%E4%BA%88%E7%BE%8E%E5%9B%BD%E5%88%B6%E9%80%A0%E5%95%86%E9%87%8D%E5%A4%A7%E8%B4%A3%E4%BB%BB-%E4%B9%94%E7%BD%97%E6%A0%B9%E6%89%B9%E4%B8%AD%E5%9B%BD%E8%BD%A6%E6%9B%B4%E5%A5%BD%E6%9B%B4%E4%BE%BF%E5%AE%9C",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T18:58:15+00:00",
+      "summary": "美国国会通过法案，计划至少15年禁止与中国、俄罗斯、伊朗及朝鲜有关的汽车进口、制造及销售，并逐步限制相关国家的汽车软硬体进入美国市场。",
+      "image": "https://s.rfi.fr/media/display/75f195ca-ebdb-11f1-acc1-1991d4929b54/w:1024/p:16x9/AP26285558238982.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "德国数字化部长警告在人工智能领域依赖美国和中国",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261226-%E5%BE%B7%E5%9B%BD%E6%95%B0%E5%AD%97%E5%8C%96%E9%83%A8%E9%95%BF%E8%AD%A6%E5%91%8A%E5%9C%A8%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E9%A2%86%E5%9F%9F%E4%BE%9D%E8%B5%96%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T18:56:18+00:00",
+      "summary": "据德国电视一台报道：在人工智能（AI）发展方面，美国和中国正以很快的速度向前推进。德国数字化部长卡斯滕·维尔德贝格（Karsten Wildberger）警告称，如果欧洲实施过多监管，就可能拖慢自身的发展步伐，进而失去竞争优势，并危及就业岗位。",
+      "image": "https://s.rfi.fr/media/display/2286102c-f997-11f1-bbdb-c96e65c7c051/w:1024/p:16x9/2026-12-16T130012Z-476455841-RC2B6OAQ9T30-RTRMADP-3-AI-HEALTH-ANXIETY.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T18:51:15+00:00",
+      "summary": "Supporters of Kataib Hezbollah protesting against the Iraqi government in Baghdad this week. The group has blamed the United States for a drone strike that killed four in southern Iraq.",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T18:44:12+00:00",
+      "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new &#039;massive&#039; strike before the end of the year.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "全球实际房价连续16个季度下跌，中国房价较2021年峰值跌26%",
+      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%85%A8%E7%90%83%E5%AE%9E%E9%99%85%E6%88%BF%E4%BB%B7%E8%BF%9E%E7%BB%AD16%E4%B8%AA%E5%AD%A3%E5%BA%A6%E4%B8%8B%E8%B7%8C%EF%BC%8C%E4%B8%AD%E5%9B%BD%E6%88%BF%E4%BB%B7%E8%BE%832021%E5%B9%B4%E5%B3%B0%E5%80%BC%E8%B7%8C26",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T18:39:14+00:00",
+      "summary": "据《金融时报》报道，全球实际房价正创下2008年以来最长连跌纪录，已连续16个季度下跌。\"实际房价\"是相较于\"名义房价\"而言的价格指标，市场上实际标出的房价通常没有扣除通胀因素，所以实际房价是指剔除通货膨胀因素后的房价，更能反映房地产真实价值的变化。因此，名义房价即使上涨，实际房价仍可能下跌。",
+      "image": "https://s.rfi.fr/media/display/55373404-bc45-11f1-857b-852b23529bb9/w:1024/p:16x9/images-296.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T17:54:47+00:00",
+      "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Apparent Russian missile was flying toward arms depot in Finland, military says",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/apparent-russian-missile-was-flying-toward-arms-depot-finland-military-says/",
+      "source": "Washington Post",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T17:54:02+00:00",
+      "summary": "The commander of the Finnish Air Force said F/A-18 Hornet fighter jets were scrambled to shoot down a missile as it approached a weapons depot.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T17:51:00+00:00",
+      "summary": "A resident removing fragments of a broken window after an air attack in Kyiv, the capital of Ukraine, on Saturday.",
+      "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T17:24:30+00:00",
+      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T17:05:04+00:00",
+      "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+      "image": "",
+      "via": "rss"
+    },
     {
       "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
@@ -166,17 +362,6 @@
       "via": "rss"
     },
     {
-      "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T16:53:01+00:00",
-      "summary": "Supporters of Kataib Hezbollah protesting against the Iraqi government in Baghdad this week. The group has blamed the United States for a drone strike that killed four in southern Iraq.",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
-      "via": "rss"
-    },
-    {
       "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
       "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
       "source": "Al Jazeera",
@@ -184,17 +369,6 @@
       "type": "broadcast",
       "published": "2026-12-26T16:39:26+00:00",
       "summary": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Mada Masr case in Egypt puts independent journalism on trial",
-      "url": "https://www.dw.com/en/mada-masr-case-in-egypt-puts-independent-journalism-on-trial/a-80285705?maca=en-rss-en-world-4025-xml-mrss",
-      "source": "Deutsche Welle",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T16:36:00+00:00",
-      "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
       "image": "",
       "via": "rss"
     },
@@ -306,17 +480,6 @@
       "published": "2026-12-26T15:42:01+00:00",
       "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
       "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T15:37:45+00:00",
-      "summary": "Supporters of Benjamin Netanyahu, the former prime minister of Israel, have protested against the country’s new government in rallies that have regularly turned violent.",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -485,7 +648,7 @@
       "via": "rss"
     },
     {
-      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
       "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
       "source": "Al Jazeera",
       "language": "en",
@@ -493,17 +656,6 @@
       "published": "2026-12-26T13:13:59+00:00",
       "summary": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
       "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T13:11:02+00:00",
-      "summary": "A resident removing fragments of a broken window after an air attack in Kyiv, the capital of Ukraine, on Saturday.",
-      "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -628,17 +780,6 @@
       "via": "rss"
     },
     {
-      "title": "India’s women Gen Z protesters fighting for change",
-      "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T11:30:00+00:00",
-      "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "Good Advice",
       "url": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
       "source": "New York Times",
@@ -705,39 +846,6 @@
       "via": "rss"
     },
     {
-      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T10:31:39+00:00",
-      "summary": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
-      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T10:25:09+00:00",
-      "summary": "Police say 15,000 of Hasina&#039;s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "China says US must ‘stop threatening Cuba’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T10:24:52+00:00",
-      "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
       "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
@@ -746,17 +854,6 @@
       "published": "2026-12-26T10:10:00+00:00",
       "summary": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
       "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
-      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T10:00:29+00:00",
-      "summary": "Mr. Rubio speaking on Pnyx hill, where ancient Athenians held democratic assemblies, with the Parthenon in the background, in Athens on Oct. 7.",
-      "image": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -788,29 +885,7 @@
       "language": "en",
       "type": "newspaper",
       "published": "2026-12-26T10:00:00+00:00",
-      "summary": "For nearly 50 years, transmissions from frequency UVB-76 have fascinated radio enthusiasts. Now one hobbyist believes he has figured its purpose with the help of AI.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "What’s happening along the Sudan-Ethiopia border?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T09:48:32+00:00",
-      "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T09:35:41+00:00",
-      "summary": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+      "summary": "For nearly 50 years, transmissions from frequency UVB-76 have fascinated radio enthusiasts. Now one hobbyist believes he has figured out its purpose with the help of AI.",
       "image": "",
       "via": "rss"
     },
@@ -837,17 +912,6 @@
       "via": "rss"
     },
     {
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T09:08:28+00:00",
-      "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
       "url": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
       "source": "Washington Post",
@@ -855,17 +919,6 @@
       "type": "newspaper",
       "published": "2026-12-26T09:02:06+00:00",
       "summary": "President Alexander Stubb blamed “Russia’s war of aggression against Ukraine” for spilling over into his country but said there was no indication it was a targeted attack on Finland.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T08:46:41+00:00",
-      "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
       "image": "",
       "via": "rss"
     },
@@ -878,17 +931,6 @@
       "published": "2026-12-26T08:11:54+00:00",
       "summary": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-london-xmas-qtfp/25xp-london-xmas-qtfp-mediumSquareAt3X.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "Photos: Christmas Celebrations Around the World",
-      "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T08:04:20+00:00",
-      "summary": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -1134,17 +1176,6 @@
       "via": "rss"
     },
     {
-      "title": "Finland says downed object was probably a Russian cruise missile",
-      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-25T23:29:11+00:00",
-      "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffa93b913-b5db-46a6-bd31-58477dfa63bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "via": "rss"
-    },
-    {
       "title": "伊藤潤二真人化注定平庸？受困二次元的恐怖世界",
       "url": "https://theinitium.com/20261226-opinion-junji-ito-live-action-series/",
       "source": "端传媒",
@@ -1376,17 +1407,6 @@
       "via": "rss"
     },
     {
-      "title": "特朗普称将签署管制芯片出口中国法案 中国预言“混乱”承诺“坚决反制”",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E7%AD%BE%E7%BD%B2%E7%AE%A1%E5%88%B6%E8%8A%AF%E7%89%87%E5%87%BA%E5%8F%A3%E4%B8%AD%E5%9B%BD%E6%B3%95%E6%A1%88-%E4%B8%AD%E5%9B%BD%E9%A2%84%E8%A8%80-%E6%B7%B7%E4%B9%B1-%E6%89%BF%E8%AF%BA-%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%88%B6",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T15:34:42+00:00",
-      "summary": "针对美国国会几乎全票通过管制芯片出口中国的重要法案，特朗普总统周四表示，尽管他对该法案有保留，且面临北京的反制威胁，但他不会对这个标志性法案动用总统否决权。",
-      "image": "https://s.rfi.fr/media/display/0d99e3fe-ffec-11f1-b8a0-dda51d11c6f2/w:1024/p:16x9/AFP-20261224-E3DR2F6-v3-HighRes-UsPresidentDonaldTrumpMakesChristmasEveCallsToN.jpg",
-      "via": "rss"
-    },
-    {
       "title": "President Xi and a farmer: A story of wheat, family and food security",
       "url": "https://news.cgtn.com/news/2026-12-25/President-Xi-and-a-farmer-A-story-of-wheat-family-and-food-security-1Tap9w0tXdm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "source": "CGTN",
@@ -1406,17 +1426,6 @@
       "published": "2026-12-25T15:11:45+00:00",
       "summary": "William N. Brown, an American professor at Xiamen University in southeast China's Fujian Province, has spent more than three decades teaching, living and writing about China. Having arrived in Xiamen with his family in 1988, Brown has witnessed the country's profound changes firsthand and made it his mission to share his experiences with the world.Brown's story is featured in the second episode of China Media Group's five-episode special program, launched on December 21, which explores the stories behind letters exchanged between Chinese President Xi Jinping and people from different walks of life. The program looks at the personal stories and ideas behind these letters, offering insights into Xi's interactions with the public and his views on governance and international cooperation.Often describing himself as \"a foreign face with a Chinese heart,\" Brown has written extensively about his life in China. His efforts to introduce the country to international audiences also earned recogni",
       "image": "https://news.cgtn.com/news/2026-12-25/CMG-program-explores-story-behind-Xi-s-letter-to-US-Professor-Brown-1Tau5clnQo8/img/0b2ec2dc8cc54a898f8aa3d3bea278d2/0b2ec2dc8cc54a898f8aa3d3bea278d2-1280.jpeg",
-      "via": "rss"
-    },
-    {
-      "title": "教皇良十四在祝福“城市与世界”前夜祈祷“圣诞和平”",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E8%89%AF%E5%8D%81%E5%9B%9B%E5%9C%A8%E5%90%91-%E5%9F%8E%E5%B8%82%E4%B8%8E%E4%B8%96%E7%95%8C-%E7%A5%9D%E7%A6%8F%E5%89%8D%E5%A4%9C%E7%A5%88%E7%A5%B7-%E5%9C%A3%E8%AF%9E%E5%92%8C%E5%B9%B3",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T14:42:47+00:00",
-      "summary": "教皇良十四在圣诞平安夜呼吁信徒以圣保罗的教诲为指引，转变看待世界的方式。他说，“愿今天这份圣诞和平在全世界生根发芽、广为传播”。",
-      "image": "https://s.rfi.fr/media/display/37bc9598-0071-11f2-8ec7-b345180e84f4/w:1024/p:16x9/2026-12-24T213252Z-744650414-RC2KEPAGKX6J-RTRMADP-3-CHRISTMAS-SEASON-POPE-EVE.jpg",
       "via": "rss"
     },
     {
@@ -1450,17 +1459,6 @@
       "published": "2026-12-25T13:34:00+00:00",
       "summary": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
       "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "特朗普：将在未来几周决定是否对古巴军事干预",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E8%A7%A3%E8%AF%B4/20261225-%E7%89%B9%E6%9C%97%E6%99%AE-%E5%B0%86%E5%9C%A8%E6%9C%AA%E6%9D%A5%E5%87%A0%E5%91%A8%E5%86%B3%E5%AE%9A%E6%98%AF%E5%90%A6%E5%AF%B9%E5%8F%A4%E5%B7%B4%E8%BF%9B%E8%A1%8C%E5%86%9B%E4%BA%8B%E5%B9%B2%E9%A2%84",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T13:07:02+00:00",
-      "summary": "古巴和美国是长期的敌对关系，华盛顿几十年来一直致力于破坏古巴共产主义政府的稳定。今年1月，美国特种部队抓获委内瑞拉总统马杜罗，让对哈瓦那军事行动的威胁再次浮出水面。几个月来，特朗普及其内阁成员不断升级对古巴领导人的威胁，声称哈瓦那政府垮台只是时间问题。美古关系正处于数十年来的最低点。总统特朗普认为古巴对美国安全构成威胁，甚至曾多次提出“吞并”古巴的可能性。但他最近的言论似乎排除了在年底前进行干预的可能性。",
-      "image": "https://s.rfi.fr/media/display/9ee670ba-0051-11f2-91b0-93f4f5b28d02/w:1024/p:16x9/2026-12-25T025409Z-1143265803-RC2MEPAXIPDS-RTRMADP-3-USA-TRUMP.jpg",
       "via": "rss"
     },
     {
@@ -1563,6 +1561,17 @@
       "via": "rss"
     },
     {
+      "title": "The Christmas truce: When the Western Front broke out in soccer",
+      "url": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
+      "source": "Washington Post",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-25T11:00:00+00:00",
+      "summary": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
+      "image": "",
+      "via": "rss"
+    },
+    {
       "title": "這一週，不漏讀： 南韓學生再上街頭",
       "url": "https://theinitium.com/20261225-weekly/",
       "source": "端传媒",
@@ -1603,7 +1612,7 @@
       "type": "newspaper",
       "published": "2026-12-25T10:01:22+00:00",
       "summary": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X-v2.jpg",
       "via": "rss"
     },
     {
@@ -2011,17 +2020,6 @@
       "published": "2026-12-24T20:36:10+00:00",
       "summary": "A prominent Chinese human rights lawyer who served seven years in prison following a nationwide crackdown on legal activists was released on Thursday after being held by police for more than a day, his daughter told Radio Free Asia, as authorities tightened restrictions on independent Christian churches ahead of Christmas.Zhou Shifeng, the former director of Beijing’s Fengrui Law Firm, may have been targeted over his efforts to assist a church, said his daughter, Zhou Yiran, a student living in the United States. His detention comes amid mounting pressure on religious communities operating outside state-approved institutions, with Christians in several parts of China reporting restrictions on Christmas celebrations, including small gatherings in private homes.Veteran Chinese journalist Gao Yu said in a post on social media platform X on Wednesday that Zhou had been taken away by police at around 8 a.m., with two officers remaining at his residence.Zhou’s daughter confirmed to RFA Manda",
       "image": "https://www.rfa.org/resizer/v2/4Q6FMT4PEVERJGBSLOYNCQWLCE.jpg?auth=691c771dace2a15a0d522cc07bcf5448bac7c601a5c4cc0ee067bb3147db8de7&smart=true&width=1500",
-      "via": "rss"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Washington Post",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-24T19:00:00+00:00",
-      "summary": "NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk started work Thursday morning to remove a pump module that helps keep the ISS from overheating.",
-      "image": "",
       "via": "rss"
     },
     {
