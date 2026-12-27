@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T21:35:45.078277+00:00",
+  "last_updated": "2026-12-27T03:58:48.165557+00:00",
   "source_counts": {
     "en": 36,
     "zh": 24
@@ -17,14 +17,40 @@
       "icon": "🌐",
       "color": "#4f8de8",
       "featured": false,
-      "articles": []
+      "articles": [
+        {
+          "title": "China and Central Asia reshape Eurasia - Pakistan Observer",
+          "url": "https://pakobserver.net/china-and-central-asia-reshape-eurasia/",
+          "source": "pakobserver.net",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-27T03:00:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "foreign_policy"
+        }
+      ]
     },
     "politics": {
       "label": "Politics & Governance",
       "icon": "🏛️",
       "color": "#9b6de8",
       "featured": false,
-      "articles": []
+      "articles": [
+        {
+          "title": "China top legislature to consider AI law proposal at year - end session -- Beijing Review",
+          "url": "http://www.bjreview.com.cn/Latest_Headlines/202612/t20261222_800454423.html",
+          "source": "bjreview.com.cn",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-22T04:00:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "politics"
+        }
+      ]
     },
     "military_security": {
       "label": "Military & Security",
@@ -38,76 +64,14 @@
       "icon": "📈",
       "color": "#3dbd86",
       "featured": false,
-      "articles": [
-        {
-          "title": "A Warning for Jensen Huang and TSMC | Watching America",
-          "url": "https://watchingamerica.com/2026/12/24/a-warning-for-jensen-huang-and-tsmc/",
-          "source": "watchingamerica.com",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-24T16:00:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "economy"
-        },
-        {
-          "title": "雁默 ： 明年若打  芯片战 ， 我方的成熟制程芯片  能打  吗 ？ |美国|欧盟|韩国|台积电",
-          "url": "https://www.163.com/dy/article/LEO82EMJ051481US.html",
-          "source": "163.com",
-          "language": "zh",
-          "type": "wire",
-          "published": "2026-12-22T01:15:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "economy"
-        }
-      ]
+      "articles": []
     },
     "society": {
       "label": "Society & Culture",
       "icon": "👥",
       "color": "#d49040",
       "featured": false,
-      "articles": [
-        {
-          "title": "What 9 Days in December Revealed About America CCP Problem",
-          "url": "https://www.theepochtimes.com/opinion/what-9-days-in-december-revealed-about-americas-ccp-problem-6139404",
-          "source": "theepochtimes.com",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-24T01:15:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "society"
-        },
-        {
-          "title": "an appalling record of human rights abuses ....",
-          "url": "https://yourdemocracy.net/drupal/node/62317",
-          "source": "yourdemocracy.net",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-23T21:15:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "society"
-        },
-        {
-          "title": "Assaults On Tibetan Activists At G20 Raise Concerns Over China Global Reach",
-          "url": "https://www.eurasiareview.com/22122026-assaults-on-tibetan-activists-at-g20-raise-concerns-over-chinas-global-reach/",
-          "source": "eurasiareview.com",
-          "language": "en",
-          "type": "wire",
-          "published": "2026-12-22T04:00:00+00:00",
-          "summary": "",
-          "image": "",
-          "via": "gdelt",
-          "category": "society"
-        }
-      ]
+      "articles": []
     },
     "maritime_security": {
       "label": "Maritime Security",
@@ -128,7 +92,20 @@
       "icon": "🤝",
       "color": "#6b7de8",
       "featured": false,
-      "articles": []
+      "articles": [
+        {
+          "title": "Drum - Tidbit - Post Courier",
+          "url": "https://www.postcourier.com.pg/drum21-12-26/",
+          "source": "postcourier.com.pg",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-20T17:45:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "bilateral_relations"
+        }
+      ]
     },
     "multilateral": {
       "label": "Multilateral & Int'l Orgs",
@@ -136,6 +113,18 @@
       "color": "#3ab8a0",
       "featured": false,
       "articles": [
+        {
+          "title": "تعليق : إقامة الحواجز لن توقف عجلة الابتكار الصيني",
+          "url": "http://arabic.peopledaily.com.cn/n3/2026/1225/c31664-20533193.html",
+          "source": "arabic.peopledaily.com.cn",
+          "language": "en",
+          "type": "wire",
+          "published": "2026-12-25T12:00:00+00:00",
+          "summary": "",
+          "image": "",
+          "via": "gdelt",
+          "category": "multilateral"
+        },
         {
           "title": "LUnion européenne conteste les taxes chinoises sur les produits laitiers",
           "url": "https://www.lafranceagricole.fr/conjoncture-laitiere/article/907787/l-union-europeenne-conteste-les-taxes-chinoises-sur-les-produits-laitiers",
@@ -152,6 +141,413 @@
     }
   },
   "latest_rss": [
+    {
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T03:21:40+00:00",
+      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "From Beijing to Miami: 10 key reads on Xi Jinping and Donald Trump’s 4 summits in 2026",
+      "url": "https://www.scmp.com/news/china/article/3378545/beijing-miami-10-key-reads-xi-jinping-and-donald-trumps-4-summits-2026",
+      "source": "SCMP",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-27T03:20:06+00:00",
+      "summary": "Catch up on some of SCMP’s biggest stories about Xi Jinping and Donald Trump’s meetings this year. If you would like to see more of our reporting, please consider subscribing.\n1. The longest day – how the Xi-Trump summit reset China-US ties in 12 hours\nIn May, Chinese President Xi Jinping held closed-door talks with his American counterpart Donald Trump following an elaborate welcome ceremony at the Great Hall of the People in Beijing.\n2. Trump’s May 2026 Beijing summit: the 43-hour whirlwind...",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/18/dec71823-f367-4b87-be6f-7887537ed339_915abdf6.jpg?itok=b9q4lvkS&v=1797560480",
+      "via": "rss"
+    },
+    {
+      "title": "韓國料理風靡全球，為何本土餐廳卻難以為繼？",
+      "url": "https://www.bbc.com/zhongwen/articles/cwj33034r0epo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-27T03:19:38+00:00",
+      "summary": "韓劇和《黑白大廚》等節目讓韓國料理風靡全球，但在本土，因食材成本上漲、員工青黃不接、疫情後外賣文化、預製菜盛行等因素，傳統韓式餐廳愈來愈難以生存。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T03:11:59+00:00",
+      "summary": "The attack on Bilal Abu Issa was &#039;to remove an immediate threat&#039;, Israeli military says.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "芬蘭指俄羅斯一周兩度侵犯領空，境內擊落疑似巡航導彈",
+      "url": "https://www.bbc.com/zhongwen/articles/cmree7e004lqo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-27T02:33:03+00:00",
+      "summary": "芬蘭國防部長表示，會嚴肅看待這宗「涉嫌侵犯領土的事件」，並已展開調查。",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T02:30:37+00:00",
+      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "從蘇聯到中國，為何看似牢不可破的強權可能比想像中脆弱？",
+      "url": "https://www.bbc.com/zhongwen/articles/cj5yygng5021o/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-27T02:05:49+00:00",
+      "summary": "BBC世界事務編輯約翰·辛普森提出疑問：突如其來的轉變，會不會比任何人預想的還要更快到來？",
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Japan’s infrastructure ‘time bombs’",
+      "url": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-27T02:00:10+00:00",
+      "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F717f6254-ffa4-470d-b009-b3f49177b591.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "via": "rss"
+    },
+    {
+      "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
+      "url": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-27T02:00:10+00:00",
+      "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
+      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F8f9b7db9-8fb1-4d74-b1d7-6ff710244dac.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
+      "via": "rss"
+    },
+    {
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T01:53:44+00:00",
+      "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Clashes erupt at anti-government protests in Israel",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T01:37:04+00:00",
+      "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Escaping to the Chinese countryside to feel we have arrived",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3379055/escaping-chinese-countryside-feel-we-have-arrived",
+      "source": "SCMP",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-27T01:30:07+00:00",
+      "summary": "The movement of shang shan xia xiang – “up to the mountains and down to the countryside” – shaped millions of lives during the Cultural Revolution. From 1968, chairman Mao Zedong sent urban youngsters, including Red Guards, to be “re-educated” by peasants. Some intellectuals were also sent off to be ideologically remoulded through labour.\nMeanwhile, many villagers longed to make the opposite journey. With economic reforms opening up opportunities from the late 1970s, successive generations moved...",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/0f039516-a9f9-4738-a5f5-8a9e7dc0b870_f9d4a8f3.jpg?itok=RcH6y7Yg&v=1797992381",
+      "via": "rss"
+    },
+    {
+      "title": "Hop aboard China’s first panda monorail",
+      "url": "https://newsus.cgtn.com/news/2026-12-27/Hop-aboard-China-s-first-panda-monorail-1TcYl6pjA88/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T01:08:19+00:00",
+      "summary": "China’s first panda-themed monorail officially hit the tracks in Chongqing on Saturday, Dec. 26. From its adorable panda-shaped nose to the panda-inspired details inside, there’s panda cuteness at every turn! The train even features rotating seats, color-changing skylights and wireless charging.Panda Paws got an exclusive sneak peek before the train’s debut. Hop aboard with us to discover what makes this ride so special and hear what passengers from around the world have to say about their panda-themed adventure.For more, check out our exclusive content on&nbsp;CGTN Now&nbsp;and subscribe to our weekly newsletter,&nbsp;The China Report.",
+      "image": "https://newsus.cgtn.com/news/2026-12-27/Hop-aboard-China-s-first-panda-monorail-1TcYl6pjA88/img/d6a8bed2adb44eec916594ef29fba845/d6a8bed2adb44eec916594ef29fba845-1280.jpeg",
+      "via": "rss"
+    },
+    {
+      "title": "Arab bus driver attacked by group of yeshiva Jews",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T00:12:17+00:00",
+      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-27T00:02:46+00:00",
+      "summary": "For the second Saturday in a row, Benjamin Netanyahu called his supporters into the streets of Tel Aviv to demonstrate against Israel’s new government.",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T00:00:02+00:00",
+      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-27T00:00:00+00:00",
+      "summary": "Israel&#039;s military claims attack on Hezbollah chief of staff as the group&#039;s supporters resume protests in Beirut.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T23:53:03+00:00",
+      "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T23:26:07+00:00",
+      "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T23:25:44+00:00",
+      "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "How Europe’s security organisation narrowly avoided a breakdown",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T23:05:52+00:00",
+      "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Pokémon GO與他們的十年：黃色的電氣鼠，永遠都只叫做比卡超",
+      "url": "https://theinitium.com/20261227-hongkong-gameon-pokemon-go-10th-anniversary/",
+      "source": "端传媒",
+      "language": "zh",
+      "type": "journal",
+      "published": "2026-12-26T23:00:00+00:00",
+      "summary": "&#x5df4;&#x58eb;&#x4e0a;&#x5c64;&#x8eca;&#x5ec2;&#x5167;&#xff0c;&#x6709;&#x4eba;&#x9589;&#x76ee;&#x990a;&#x795e;&#x3001;&#x6709;&#x4eba;&#x8ffd;&#x770b;&#x793e;&#x4ea4;&#x5e73;&#x53f0;&#x71b1;&#x8a71;&#xff0c;&#x5404;&#x81ea;&#x4eab;&#x53d7;&#x4e0a;&#x73ed;&#x524d;&#x5c6c;&#x65bc;&#x81ea;&#x5df1;&#x7684;&#x7247;&#x523b;&#x3002;Celester&#x7fd2;&#x6163;&#x5750;&#x5728;&#x5de6;&#x908a;&#x9760;&#x7a97;&#x4f4d;&#x7f6e;&#xff0c;&#x907f;&#x958b;&#x592a;&#x967d;&#x76f4;&#x5c04;&#xff0c;&#x624b;&#x6a5f;&#x87a2;&#x5e55;&#x624d;&#x4e0d;&#x6703;&#x53cd;&#x5149;&#x3002;&#x5979;&#x9ede;&#x958b;&#x7cbe;&#x9748;&#x7403;&#x5716;&#x793a;&#xff0c;&#x62c7;&#x6307;&#x7d14;&#x719f;&#x5730;&#x300c;&#x8f49;&#x300d;&#x904e;&#x88dc;&#x7d66;&#x7ad9;&#xff0c;&#x91ce;&#x751f;&#x7cbe;&#x9748;&#x51fa;&#x73fe;&#xff0c;&#x5979;&#x53c8;&#x7528;&#x98df;&#x6307;&#x5283;&#x51fa;&#x4e00;&#x9053;&#x5f27;&#x7dda;&#xff0c;&#x5c07;&#x7cbe;&#x9748;&#x6536;&#x670d;&#x3002;&#x9019;&#x4f4d;&#x300a;Pok&#xe9;mon GO&#x300b;&#x73a9;&#x5bb6;&",
+      "image": "https://storage.ghost.io/c/bd/52/bd52a4c1-eed6-4103-b487-e9a77365f6b3/content/images/2026/12/L1004874.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Thousands answer Netanyahu’s call to protest Israel’s new government",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/thousands-answer-netanyahus-call-protest-israels-new-government/",
+      "source": "Washington Post",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T22:39:44+00:00",
+      "summary": "At least 13 police officers were injured in clashes with protesters.  Some officials have raised alarm about Netanyahu’s refusal to accept the election results.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T22:27:05+00:00",
+      "summary": "Pakistan’s information minister, Attaullah Tarar, in March. Mr. Tarar criticized Al Jazeera’s choice of terminology in its coverage of an attack on a mining project in Balochistan Province this month.",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "source": "New York Times",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T22:26:50+00:00",
+      "summary": "An Israeli strike hit an apartment of a residential complex in Dohat al-Hoss, south of Beirut, on Saturday.",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Israel targets senior Hezbollah commander in strike on Beirut suburb",
+      "url": "https://www.washingtonpost.com/world/2026/12/26/israel-targets-senior-hezbollah-commander-strike-beirut-suburb/",
+      "source": "Washington Post",
+      "language": "en",
+      "type": "newspaper",
+      "published": "2026-12-26T22:24:46+00:00",
+      "summary": "The Israel Defense Forces said in a statement the target was Bilal Abu Issa, whom it identified as Hezbollah’s military chief of staff.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T22:19:57+00:00",
+      "summary": "Man Utd are being heavily linked with Jean-Philippe Matata and Ivan Toney, while Lewis Hall is a long-term target.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "华为22岁女员工疑遭霸凌坠楼身亡，中国年轻人的职场困境再引关注",
+      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E8%A6%81%E9%97%BB%E5%88%86%E6%9E%90/20261226-%E5%8D%8E%E4%B8%BA22%E5%B2%81%E5%A5%B3%E5%91%98%E5%B7%A5%E7%96%91%E9%81%AD%E9%9C%B8%E5%87%8C%E5%9D%A0%E6%A5%BC%E8%BA%AB%E4%BA%A1%EF%BC%8C%E4%B8%AD%E5%9B%BD%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E8%81%8C%E5%9C%BA%E5%9B%B0%E5%A2%83%E5%86%8D%E5%BC%95%E5%85%B3%E6%B3%A8",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T21:48:37+00:00",
+      "summary": "长期以来，劳工议题一直是中国社会颇具争议的议题之一，往往能带来激烈的讨论，这次也不例外。星期五（12月25日）圣诞节当天，一则关于“华为财经 22 岁女员工疑遭霸凌跳楼”的话题冲上微博热搜。",
+      "image": "https://s.rfi.fr/media/display/7bf4675e-0175-11f2-b91d-216aed18483f/w:1024/p:16x9/Screenshot-2026-12-26-223619.png",
+      "via": "rss"
+    },
+    {
+      "title": "Halal butchery in France faces online Islamophobic attacks",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T21:44:53+00:00",
+      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T21:37:24+00:00",
+      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "欧安组织成员国就未来四年轮值主席国安排达成共识",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%AC%A7%E5%AE%89%E7%BB%84%E7%BB%87%E6%88%90%E5%91%98%E5%9B%BD%E5%B0%B1%E6%9C%AA%E6%9D%A5%E5%9B%9B%E5%B9%B4%E8%BD%AE%E5%80%BC%E4%B8%BB%E5%B8%AD%E5%9B%BD%E5%AE%89%E6%8E%92%E8%BE%BE%E6%88%90%E5%85%B1%E8%AF%86",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T21:31:36+00:00",
+      "summary": "欧洲安全与合作组织（欧安组织）轮值主席国瑞士周六（12月26日）在社交平台X上宣布，尽管成员国在乌克兰战争问题上存在分歧，但各方最终就未来四年轮值主席国安排达成共识，将由挪威、阿塞拜疆、奥地利和亚美尼亚依次担任轮值主席国。",
+      "image": "https://s.rfi.fr/media/display/b5fac58a-0173-11f2-97bc-c96e65c7c051/w:1024/p:16x9/2026-12-26T211514Z-1969814075-RC2H0PAQJ0J1-RTRMADP-3-OSCE-CHAIR.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "刚果（金）埃博拉疫情已致逾7000人死亡 病死率约达50%",
+      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E5%88%9A%E6%9E%9C-%E9%87%91-%E5%9F%83%E5%8D%9A%E6%8B%89%E7%96%AB%E6%83%85%E5%B7%B2%E8%87%B4%E9%80%BE7000%E4%BA%BA%E6%AD%BB%E4%BA%A1-%E7%97%85%E6%AD%BB%E7%8E%87%E7%BA%A6%E8%BE%BE50",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T21:28:20+00:00",
+      "summary": "刚果民主共和国（刚果（金））历史上死亡人数最多的一次埃博拉疫情仍在蔓延。在这个饱受武装冲突困扰的中部非洲大国，累计确诊病例已接近1.4万例，死亡人数超过7000人。",
+      "image": "https://s.rfi.fr/media/display/40e054e0-0173-11f2-94d8-93f4f5b28d02/w:1024/p:16x9/2026-12-25T122207Z-132306580-RC2DEPA1R985-RTRMADP-3-HEALTH-EBOLA-CONGO-CHRISTMAS.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T21:25:48+00:00",
+      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "基辅数千栋住宅楼供暖中断 泽连斯基警告俄军或在新年前发动大规模袭击",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E5%9F%BA%E8%BE%85%E6%95%B0%E5%8D%83%E6%A0%8B%E4%BD%8F%E5%AE%85%E6%A5%BC%E4%BE%9B%E6%9A%96%E4%B8%AD%E6%96%AD-%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%AD%A6%E5%91%8A%E4%BF%84%E5%86%9B%E6%88%96%E5%9C%A8%E6%96%B0%E5%B9%B4%E5%89%8D%E5%8F%91%E5%8A%A8%E5%A4%A7%E8%A7%84%E6%A8%A1%E8%A2%AD%E5%87%BB",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T21:24:18+00:00",
+      "summary": "乌克兰总统泽连斯基周六(12月26日）表示，圣诞节停火刚一结束，俄军便再次对乌克兰发动导弹和无人机袭击，导致基辅至少3000栋住宅楼供暖中断。泽连斯基警告，俄罗斯可能在新年前发动新一轮大规模空袭。",
+      "image": "https://s.rfi.fr/media/display/b2295b2a-0172-11f2-bed6-93f4f5b28d02/w:1024/p:16x9/2026-12-26T124052Z-2016077022-RC2OFPAYPF9Z-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T21:21:51+00:00",
+      "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+      "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "波兰称一架俄罗斯无人机侵犯其领空并坠毁",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261226-%E6%B3%A2%E5%85%B0%E7%A7%B0%E4%B8%80%E6%9E%B6%E4%BF%84%E7%BD%97%E6%96%AF%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BE%B5%E7%8A%AF%E5%85%B6%E9%A2%86%E7%A9%BA%E5%B9%B6%E5%9D%A0%E6%AF%81",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T21:21:31+00:00",
+      "summary": "波兰军方周六（12月26日）通报，一架俄罗斯无人机侵犯波兰领空，随后在波兰境内坠毁。近期，俄罗斯与其周边北约成员国之间的紧张关系不断加剧。",
+      "image": "https://s.rfi.fr/media/display/256e28a6-fdf7-11f1-96f7-b345180e84f4/w:1024/p:16x9/2026-12-21T091813Z-1069635771-RC2AAPAUOQIR-RTRMADP-3-UKRAINE-CRISIS-POLAND-RUSSIA.jpg",
+      "via": "rss"
+    },
+    {
+      "title": "特朗普考虑对古巴动武 美军近20架空中加油机向佛罗里达州集结",
+      "url": "https://www.rfi.fr/cn/%E7%BE%8E%E6%B4%B2/20261226-%E7%89%B9%E6%9C%97%E6%99%AE%E8%80%83%E8%99%91%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8A%A8%E6%AD%A6-%E7%BE%8E%E5%86%9B%E8%BF%9120%E6%9E%B6%E7%A9%BA%E4%B8%AD%E5%8A%A0%E6%B2%B9%E6%9C%BA%E5%90%91%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E%E9%9B%86%E7%BB%93",
+      "source": "法广中文",
+      "language": "zh",
+      "type": "broadcast",
+      "published": "2026-12-26T21:17:30+00:00",
+      "summary": "美国总统特朗普考虑是否对古巴采取军事行动之际，法新社周六(12月26日）对飞行数据的分析显示，过去24小时内，美军已从美国各地向邻近古巴的佛罗里达州多座基地调派近20架空中加油机。",
+      "image": "https://s.rfi.fr/media/display/bbdaaf26-0171-11f2-b906-216aed18483f/w:1024/p:16x9/2026-12-25T025415Z-1611013935-RC2MEPAX6JI4-RTRMADP-3-USA-TRUMP.jpg",
+      "via": "rss"
+    },
     {
       "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
       "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
@@ -172,17 +568,6 @@
       "published": "2026-12-26T20:45:09+00:00",
       "summary": "Residents of Taiz in southwest Yemen prepared to evacuate on Saturday as fighting around the besieged city intensified.",
       "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-saudi-deaths-photo1-lqgz/26int-saudi-deaths-photo1-lqgz-mediumSquareAt3X.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T20:26:42+00:00",
-      "summary": "For the second Saturday in a row, Benjamin Netanyahu called his supporters into the streets of Tel Aviv to demonstrate against Israel’s new government.",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-top-photo-SUB-kzvl/26int-israel-protests-top-photo-SUB-kzvl-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -351,28 +736,6 @@
       "via": "rss"
     },
     {
-      "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T16:55:29+00:00",
-      "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T16:39:26+00:00",
-      "summary": "President Trump&#039;s escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "乍得军方宣布其巡逻队遭圣战组织博科圣地袭击 56军人丧生",
       "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261226-%E4%B9%8D%E5%BE%97%E5%86%9B%E6%96%B9%E5%AE%A3%E5%B8%83%E5%85%B6%E5%B7%A1%E9%80%BB%E9%98%9F%E9%81%AD%E5%9C%A3%E6%88%98%E7%BB%84%E7%BB%87%E5%8D%9A%E7%A7%91%E5%9C%A3%E5%9C%B0%E8%A2%AD%E5%87%BB-56%E5%86%9B%E4%BA%BA%E4%B8%A7%E7%94%9F",
       "source": "法广中文",
@@ -428,17 +791,6 @@
       "via": "rss"
     },
     {
-      "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:46:05+00:00",
-      "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
       "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
       "source": "New York Times",
@@ -461,28 +813,6 @@
       "via": "rss"
     },
     {
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:43:43+00:00",
-      "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Hezbollah supporters block Beirut airport road as protests resume",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:42:01+00:00",
-      "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
       "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
       "source": "New York Times",
@@ -501,61 +831,6 @@
       "type": "newspaper",
       "published": "2026-12-26T15:30:00+00:00",
       "summary": "At least four people have been killed and 25 injured across Ukraine since the first of three holiday ceasefires ended, local authorities said.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Ukrainian war widow joins border guards after husband’s death",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:27:40+00:00",
-      "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:13:38+00:00",
-      "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:05:29+00:00",
-      "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T15:04:20+00:00",
-      "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year&#039;.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Kim Jong Un opens new ski resort aimed at boosting North Korea tourism",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kim-jong-un-opens-new-ski-resort-aimed-at-boosting-north-korea-tourism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T14:30:37+00:00",
-      "summary": "North Korea’s Kim Jong Un unveiled a new ski resort near the Chinese border.",
       "image": "",
       "via": "rss"
     },
@@ -604,17 +879,6 @@
       "via": "rss"
     },
     {
-      "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T13:42:22+00:00",
-      "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "What to Know About the Anti-Government Protests in Israel",
       "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
       "source": "New York Times",
@@ -648,28 +912,6 @@
       "via": "rss"
     },
     {
-      "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-      "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T13:13:59+00:00",
-      "summary": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "What to expect as Serbia heads to key presidential election?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/what-to-expect-as-serbia-heads-to-key-presidential-election?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T13:00:57+00:00",
-      "summary": "A new student-led coalition won a parliament majority in October, ending the dominance of the governing party.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "路透：一艘美国海军船舰出现在古巴海岸附近",
       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E8%B7%AF%E9%80%8F-%E4%B8%80%E8%89%98%E7%BE%8E%E5%9B%BD%E6%B5%B7%E5%86%9B%E8%88%B9%E8%88%B0%E5%87%BA%E7%8E%B0%E5%9C%A8%E5%8F%A4%E5%B7%B4%E6%B5%B7%E5%B2%B8%E9%99%84%E8%BF%91",
       "source": "法广中文",
@@ -692,6 +934,17 @@
       "via": "rss"
     },
     {
+      "title": "China concludes 2nd maritime traffic law mission near Taiwan Island",
+      "url": "https://news.cgtn.com/news/2026-12-26/China-concludes-2nd-maritime-traffic-law-mission-near-Taiwan-Island-1Tc2WSUnX7q/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T12:51:04+00:00",
+      "summary": "China's Ministry of Transport has concluded the second special maritime traffic law enforcement operation in waters east of Taiwan Island, the ministry said on Saturday.From December 23 to 26, the ministry organized the Fujian Maritime Safety Administration, the Shanghai Maritime Safety Administration and the East China Sea Rescue Bureau to jointly carry out the operation and conduct maritime life-saving rescue drills.The operation aimed to fully exercise China's maritime administrative jurisdiction and ensure the safety of vessel navigation, the ministry said.The action was a necessary response to Japan and the Philippines' announcement of the launch of the so-called negotiations on maritime delimitation in waters east of China's Taiwan Island, a move that seriously infringes upon China's territorial sovereignty and maritime rights and interests.The operation covered 1,075 nautical miles and inspected 205 passing vessels, safeguarding navigation safety and further testing maritime eme",
+      "image": "https://news.cgtn.com/news/2026-12-26/China-concludes-2nd-maritime-traffic-law-mission-near-Taiwan-Island-1Tc2WSUnX7q/img/fe2de54810604d77bc226dcbf4923c5d/fe2de54810604d77bc226dcbf4923c5d-750.jpeg",
+      "via": "rss"
+    },
+    {
       "title": "毛泽东诞辰韶山人潮涌入中国青年高喊“革命无罪、造反有理”",
       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261226-%E6%AF%9B%E6%B3%BD%E4%B8%9C%E8%AF%9E%E8%BE%B0%E9%9F%B6%E5%B1%B1%E4%BA%BA%E6%BD%AE%E6%B6%8C%E5%85%A5%E4%B8%AD%E5%9B%BD%E9%9D%92%E5%B9%B4%E9%AB%98%E5%96%8A-%E9%9D%A9%E5%91%BD%E6%97%A0%E7%BD%AA-%E9%80%A0%E5%8F%8D%E6%9C%89%E7%90%86",
       "source": "法广中文",
@@ -700,28 +953,6 @@
       "published": "2026-12-26T12:40:13+00:00",
       "summary": "中共已故领导人毛泽东诞辰133周年。据中央社消息，在其故乡湖南韶山，毛泽东广场昨晚人潮汹涌，大批民众挥舞红旗、合唱红歌及高喊“人民万岁”、“毛主席万岁”等口号；年轻人成为纪念毛诞主力，高喊“革命无罪，造反有理”。",
       "image": "https://s.rfi.fr/media/display/6f9eccde-0129-11f2-a250-93f4f5b28d02/w:1024/p:16x9/HunanShaoshanPlMaoZedong-2026-12-26-133400.png",
-      "via": "rss"
-    },
-    {
-      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T12:38:46+00:00",
-      "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "As the US threatens Cuba, what are the possible scenarios?",
-      "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T12:17:42+00:00",
-      "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is &#039;very real&#039;.",
-      "image": "",
       "via": "rss"
     },
     {
@@ -747,17 +978,6 @@
       "via": "rss"
     },
     {
-      "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T11:50:13+00:00",
-      "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
-      "image": "",
-      "via": "rss"
-    },
-    {
       "title": "圣诞停火刚结束 俄罗斯导弹轰炸了基辅和文尼察等地 已知11人受伤",
       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E5%9C%A3%E8%AF%9E%E5%81%9C%E7%81%AB%E5%88%9A%E7%BB%93%E6%9D%9F-%E4%BF%84%E7%BD%97%E6%96%AF%E5%AF%BC%E5%BC%B9%E8%BD%B0%E7%82%B8%E4%BA%86%E5%9F%BA%E8%BE%85%E5%92%8C%E6%96%87%E5%B0%BC%E5%AF%9F%E7%AD%89%E5%9C%B0-%E5%B7%B2%E7%9F%A511%E4%BA%BA%E5%8F%97%E4%BC%A4",
       "source": "法广中文",
@@ -766,17 +986,6 @@
       "published": "2026-12-26T11:38:16+00:00",
       "summary": "俄罗斯无视延长圣诞节停火的呼吁，在周五至周六夜间，用弹道导弹袭击了乌克兰首都基辅和文尼察及扎波罗热等地。此前美国斡旋的节日停火第一阶段曾使敌对行动明显减少，尽管双方互指对方违反了停火。",
       "image": "https://s.rfi.fr/media/display/248d5166-011f-11f2-9a09-93f4f5b28d02/w:1024/p:16x9/%D1%83%D0%B4%D0%B0%D1%80%D0%B8-%D0%BF%D0%BE-%D0%B2%D1%96%D0%BD%D0%BD%D0%B8%D1%86%D1%96.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "Ebola death toll surpasses 7,000 in DR Congo",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
-      "source": "Al Jazeera",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T11:35:49+00:00",
-      "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
-      "image": "",
       "via": "rss"
     },
     {
@@ -810,17 +1019,6 @@
       "published": "2026-12-26T10:58:00+00:00",
       "summary": "The AfD in Germany is not alone: In many European countries, parties far to the right of the political spectrum are on the rise or even in government. What explains their success and how do they differ from one another?",
       "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T10:54:18+00:00",
-      "summary": "Pakistan’s information minister, Attaullah Tarar, in March. Mr. Tarar criticized Al Jazeera’s choice of terminology in its coverage of an attack on a mining project in Balochistan province earlier this month.",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -890,6 +1088,17 @@
       "via": "rss"
     },
     {
+      "title": "China regains 2,300-year-old silk manuscript volume from US",
+      "url": "https://news.cgtn.com/news/2026-12-26/China-regains-2-300-year-old-silk-manuscript-volume-from-US-1TbFuodShsk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T09:58:01+00:00",
+      "summary": "China has regained the final volume of the 2,300-year-old Zidanku Silk Manuscripts from the United States, reuniting all three volumes of the national treasure, the National Cultural Heritage Administration announced Saturday.The Zidanku Silk Manuscripts were unearthed in 1942 from a tomb of the ancient Chu state at the Zidanku site in Changsha, capital city of central China's Hunan Province. In 1946, they were illegally taken to the US. Experts believe they are the only known silk manuscripts from the Warring States period (475 BC-221 BC). They are also the earliest silk texts discovered to date, representing the earliest known example of a classical Chinese book in the true sense.The New York-based Arthur M. Sackler Foundation gifted Volume I of the manuscript to the National Cultural Heritage Administration, with the transfer ceremony held at the Chinese Consulate General in New York on November 9. It is now preserved in the Hunan Museum in Changsha. The other two volumes, Volume II",
+      "image": "https://news.cgtn.com/news/2026-12-26/China-regains-2-300-year-old-silk-manuscript-volume-from-US-1TbFuodShsk/img/9b36cb7028b94dd99807d9155d93b260/9b36cb7028b94dd99807d9155d93b260-1280.jpeg",
+      "via": "rss"
+    },
+    {
       "title": "欲摆脱对中国依赖  日本投资3700多亿日元开发海底稀土",
       "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261226-%E6%AC%B2%E6%91%86%E8%84%B1%E5%AF%B9%E4%B8%AD%E5%9B%BD%E4%BE%9D%E8%B5%96-%E6%97%A5%E6%9C%AC%E6%8A%95%E8%B5%843700%E5%A4%9A%E4%BA%BF%E6%97%A5%E5%85%83%E5%BC%80%E5%8F%91%E6%B5%B7%E5%BA%95%E7%A8%80%E5%9C%9F",
       "source": "法广中文",
@@ -934,6 +1143,28 @@
       "via": "rss"
     },
     {
+      "title": "Three ancient Zidanku silk manuscripts reunite in China after 80 years",
+      "url": "https://news.cgtn.com/news/2026-12-26/Three-ancient-Zidanku-silk-manuscripts-reunite-in-China-after-80-years-1TbKTcMWphe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T08:00:01+00:00",
+      "summary": "All three volumes of the ancient Zidanku silk manuscripts have now been reunited in China, following the return of the first volume, Four Seasons Decrees, from the United States after nearly 80 years abroad.The National Cultural Heritage Administration announced at a press conference in Beijing that the manuscript arrived safely in China on November 11, 2026, completing the return of the three-volume collection.Comprising more than 900 Chinese characters, the Zidanku silk manuscripts are regarded as the earliest known physical example of a Chinese book-length text. They hold immense value for the study of ancient Chinese writing, texts, intellectual history and the development of Chinese scholarship.The manuscripts were looted from a Chu tomb at Zidanku in Changsha, central China's Hunan Province, in 1942. They are the only known surviving silk manuscripts from the Warring States Period (475-221 BC) and the earliest silk manuscripts discovered in China.The collection contains rich mate",
+      "image": "https://news.cgtn.com/news/2026-12-26/Three-ancient-Zidanku-silk-manuscripts-reunite-in-China-after-80-years-1TbKTcMWphe/img/4206590ba24742d3a891ff22706b02c2/4206590ba24742d3a891ff22706b02c2-750.png",
+      "via": "rss"
+    },
+    {
+      "title": "Panda-themed monorail hits the tracks in Chongqing",
+      "url": "https://news.cgtn.com/news/2026-12-26/Panda-themed-monorail-hits-the-tracks-in-Chongqing-1TbKGp4wl4k/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T07:46:27+00:00",
+      "summary": "Chongqing's new panda-themed monorail is officially in service today! From panda-shaped details and playful grab handles to 180-degree rotating seats and panoramic windows, this ride offers a whole new way to explore the city's stunning skyline and riverside views.",
+      "image": "https://news.cgtn.com/news/2026-12-26/Panda-themed-monorail-hits-the-tracks-in-Chongqing-1TbKGp4wl4k/img/b3a29993dd5c44d583f64b135c0c05fe/b3a29993dd5c44d583f64b135c0c05fe-1280.png",
+      "via": "rss"
+    },
+    {
       "title": "Iran: Victims without justice one year after protests",
       "url": "https://www.dw.com/en/iran-victims-without-justice-one-year-after-protests/a-80295560?maca=en-rss-en-world-4025-xml-mrss",
       "source": "Deutsche Welle",
@@ -953,6 +1184,17 @@
       "published": "2026-12-26T07:00:08+00:00",
       "summary": "President Xi Jinping urged Communist Party cadres to “resist predatory luring and corrosive influence” at all times and in all places as he presided over the Politburo’s year-end meeting this week.\nThe session – often called the “democratic life meeting”, where officials practise criticism and self-criticism – was held on Thursday and Friday, according to Xinhua. At the meeting, Xi heard reports on the Politburo’s efforts to improve party conduct and cut pointless formalities, the official news...",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/26/2b7ff232-c2c1-4a7b-89fe-1127ff6162e2_882fae81.jpg?itok=oEsddQmW&v=1798267342",
+      "via": "rss"
+    },
+    {
+      "title": "3D scans reveal 42 dragons on ancient Chinese bronze artifact",
+      "url": "https://news.cgtn.com/news/2026-12-26/3D-scans-reveal-42-dragons-on-ancient-Chinese-bronze-artifact-1TbAnnRQ8lW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-26T06:52:35+00:00",
+      "summary": "The Hubei Provincial Museum in Wuhan, central China's Hubei Province, has released new research findings from the 3D digital reconstruction of the Zeng Hou Yi bronze drum stand, a national first-class cultural relic in its collection. Using non-destructive CT scanning and 3D reconstruction technologies, researchers have confirmed for the first time that the intricate bronze artifact features 42 dragons, while also uncovering details of its internal structure and casting techniques.The research was jointly conducted by the Hubei Provincial Museum and the Institute of High Energy Physics of the Chinese Academy of Sciences.Using industrial CT scanning, the team examined the artifact without causing any damage and generated a high-precision 3D model, revealing details of its internal structure that were previously difficult to observe.Unearthed in 1978 from the tomb of Marquis Yi of Zeng in Suizhou, Hubei Province, the bronze drum stand features intricately intertwined dragons arranged in ",
+      "image": "https://news.cgtn.com/news/2026-12-26/3D-scans-reveal-42-dragons-on-ancient-Chinese-bronze-artifact-1TbAnnRQ8lW/img/d0770bf66891495183130b96c905ba8f/d0770bf66891495183130b96c905ba8f-1280.jpeg",
       "via": "rss"
     },
     {
@@ -1022,17 +1264,6 @@
       "via": "rss"
     },
     {
-      "title": "German winemakers go teetotal as drinkers shy away from alcohol",
-      "url": "https://www.ft.com/content/3e47a7c6-3589-4a17-94bb-ffaef8096e51?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T05:00:20+00:00",
-      "summary": "Alcohol-free wine is a rare success story in a centuries-old industry hit by surging costs and falling demand",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2c77b516-7133-4f13-a4fb-a82104f1b9f8.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "via": "rss"
-    },
-    {
       "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
       "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
       "source": "Financial Times",
@@ -1044,17 +1275,6 @@
       "via": "rss"
     },
     {
-      "title": "China on course for $300bn tax record after crackdown on wealthy",
-      "url": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T05:00:20+00:00",
-      "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F34d2e9ed-1632-4b01-943a-9076308513bf.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "via": "rss"
-    },
-    {
       "title": "Amazon falls further behind Starlink in satellite internet race",
       "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
       "source": "Financial Times",
@@ -1063,17 +1283,6 @@
       "published": "2026-12-26T05:00:10+00:00",
       "summary": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin",
       "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F4f201f80-eb2f-41d8-a42a-338ca152fa6b.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "via": "rss"
-    },
-    {
-      "title": "Luxury yachts prove no safe harbour from cyber attack",
-      "url": "https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T05:00:10+00:00",
-      "summary": "Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9ccaef0c-c885-4851-af15-8da8da26f0bc.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
       "via": "rss"
     },
     {
@@ -1110,28 +1319,6 @@
       "via": "rss"
     },
     {
-      "title": "China releases 136 key sci-tech questions on ultra-low orbit",
-      "url": "https://news.cgtn.com/news/2026-12-26/China-releases-136-key-sci-tech-questions-on-ultra-low-orbit-1TbkvraIfle/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T02:19:40+00:00",
-      "summary": "China's Institute of Mechanics and National Science Library, both under the Chinese Academy of Sciences, along with other institutions, jointly released a list of 136 key scientific and technological questions concerning the understanding and utilization of ultra-low Earth orbit on Friday.Focusing on the emerging space environment at altitudes of 100 to 350 kilometers, the list identifies 136 key questions across six major fields and 34 thematic areas. These include 79 scientific questions and 57 technological challenges, covering areas such as space environment understanding, sustained flight and long-term orbital residence, and large-scale utilization.The release is expected to help research institutes, universities and businesses identify frontier scientific questions and key technological bottlenecks in the field, providing a reference for research planning and the development of major projects.It is also expected to promote interdisciplinary research and collaboration among indust",
-      "image": "https://news.cgtn.com/news/2026-12-26/China-releases-136-key-sci-tech-questions-on-ultra-low-orbit-1TbkvraIfle/img/d77687478813455f9847217b98e7dc2e/d77687478813455f9847217b98e7dc2e-750.jpeg",
-      "via": "rss"
-    },
-    {
-      "title": "The wild year in the world’s hottest stock market",
-      "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-26T02:00:09+00:00",
-      "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
-      "image": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F9c500fe0-0235-47ba-9793-ebe78b1144fe.jpg?source=next-home-page&dpr=2&width=580&fit=scale-down",
-      "via": "rss"
-    },
-    {
       "title": "Revived Trump-Xi bromance caps a year of showman diplomacy",
       "url": "https://www.scmp.com/opinion/china-opinion/article/3379003/revived-trump-xi-bromance-caps-year-showman-diplomacy",
       "source": "SCMP",
@@ -1140,17 +1327,6 @@
       "published": "2026-12-26T01:30:08+00:00",
       "summary": "Picture hosting a summit with the heads of the world’s leading political and economic powers on your own property, with a gold-plated statue of yourself at the entrance. Normally, this would be the stuff of Hollywood, not actual track-one diplomacy.\nThat was exactly the spectacle orchestrated by US President Donald Trump, though, when the Group of 20 nations converged on the Trump National Doral resort in Doral, Florida, on December 14 and 15. The summit was the first in the United States since...",
       "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/23/7b022cbb-5f10-4c37-a524-b2fbd22da985_7ce3d09f.jpg?itok=xpM0-S3Z&v=1798004264",
-      "via": "rss"
-    },
-    {
-      "title": "Ashore or aboard? Adapting 'The Legend of 1900' in China",
-      "url": "https://news.cgtn.com/news/2026-12-26/Ashore-or-aboard-Adapting-The-Legend-of-1900-in-China-1T8mVOGqYz6/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-26T01:20:20+00:00",
-      "summary": "A ship. A piano. And a man who chose never to leave.First told in an Italian novella and later adapted into a global hit film, the legendary story of \"1900\" – a pianist who spent his entire life aboard an ocean liner – has resonated across cultures and generations. Now, a Chinese creative team is bringing the beloved tale to the musical stage, offering a fresh perspective on a story audiences thought they already knew.For producer Liang Yibing, the challenge of adapting the story was part of its appeal.\"The harder something is to adapt, the more it sparks our creative drive,\" she said. What drew the team to the original Italian novella, Novecento. Un monologo, was not only its recognition in China, but also the room it leaves for interpretation. At its heart, the production returns to 1900 himself – a character Liang describes as embodying \"a very innocent wish that exists in everyone's heart.\"For Xu Junshuo, who plays 1900, bringing such a reserved character to life requires a balance",
-      "image": "https://video.cgtn.com/news/2026-12-26/Ashore-or-aboard-Adapting-The-Legend-of-1900-in-China-1T8mVOGqYz6/video/wu_1kammbcvf1dn11gu81nce101t38ne/wu_1kammbcvf1dn11gu81nce101t38ne-750.png",
       "via": "rss"
     },
     {
@@ -1253,17 +1429,6 @@
       "via": "rss"
     },
     {
-      "title": "经济学家呼吁欧盟对中国采取更强硬立场",
-      "url": "https://www.rfi.fr/cn/%E4%B8%AD%E5%9B%BD/20261225-%E7%BB%8F%E6%B5%8E%E5%AD%A6%E5%AE%B6%E5%91%BC%E5%90%81%E6%AC%A7%E7%9B%9F%E5%AF%B9%E4%B8%AD%E5%9B%BD%E9%87%87%E5%8F%96%E6%9B%B4%E5%BC%BA%E7%A1%AC%E7%AB%8B%E5%9C%BA",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T21:20:12+00:00",
-      "summary": "据德国《时代周报》报道：德国国有开发银行复兴银行(KfW)的首席经济学家迪尔克·舒马赫（Dirk Schumacher）表示，中国正在用大量产品冲击全球市场。他呼吁欧盟采取更强硬的对华贸易政策，除了征收关税外，还应对中国商品实施进口配额。",
-      "image": "https://s.rfi.fr/media/display/6e16388c-0f43-11ea-8070-005056bfe576/w:1024/p:16x9/66c666bedab0165c912230ef111bb89d70cb9248.jpg",
-      "via": "rss"
-    },
-    {
       "title": "真主党旅宣布袭击了科威特境内美军基地， 以回应美国针对伊拉克的侵略行径",
       "url": "https://www.rfi.fr/cn/%E4%B8%AD%E4%B8%9C/20261225-%E7%9C%9F%E4%B8%BB%E5%85%9A%E6%97%85%E5%AE%A3%E5%B8%83%E8%A2%AD%E5%87%BB%E4%BA%86%E7%A7%91%E5%A8%81%E7%89%B9%E5%A2%83%E5%86%85%E7%BE%8E%E5%86%9B%E5%9F%BA%E5%9C%B0%EF%BC%8C-%E4%BB%A5%E5%9B%9E%E5%BA%94%E7%BE%8E%E5%9B%BD%E9%92%88%E5%AF%B9%E4%BC%8A%E6%8B%89%E5%85%8B%E7%9A%84%E4%BE%B5%E7%95%A5%E8%A1%8C%E5%BE%84",
       "source": "法广中文",
@@ -1272,28 +1437,6 @@
       "published": "2026-12-25T21:16:53+00:00",
       "summary": "一支由伊朗支持、势力强大的伊拉克民兵武装“真主党旅”于周五宣称对前一天针对科威特境内美军基地的袭击负责，并称此举是为了回应“近期美国针对伊拉克的侵略行径”。",
       "image": "https://s.rfi.fr/media/display/84d1551a-fa29-11f1-bfd4-216aed18483f/w:1024/p:16x9/AP26134643064464.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "在中国张掖，兔狲和大型风电项目的斗争有进展了",
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261225-%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%BC%A0%E6%8E%96%EF%BC%8C%E5%85%94%E7%8B%B2%E5%92%8C%E5%A4%A7%E5%9E%8B%E9%A3%8E%E7%94%B5%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%96%97%E4%BA%89%E6%9C%89%E8%BF%9B%E5%B1%95%E4%BA%86",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T21:11:38+00:00",
-      "summary": "本期法国世界报头版关注点如下：美国加大力度向古巴施压、2026年成为石油中间商大赚特赚的一年、特朗普家族企业受到监控、法国2027年总统选举各党派近况、圣诞和元旦期间，法兰西岛大区各大医院医疗资源紧张、法国媒体遭受信息泄露、法国国防独立和战略模式受到新技术和有限的预算的威胁、法国高校政治化的动员走向式微等等。",
-      "image": "https://s.rfi.fr/media/display/bfc63ba2-00a7-11f2-a3c9-93f4f5b28d02/w:1024/p:16x9/AP04070909886.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "芬兰称其击落的飞行物疑似俄罗斯巡航导弹，欧洲领导人密集发声",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E8%8A%AC%E5%85%B0%E7%A7%B0%E5%85%B6%E5%87%BB%E8%90%BD%E7%9A%84%E9%A3%9E%E8%A1%8C%E7%89%A9%E7%96%91%E4%BC%BC%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%A1%E8%88%AA%E5%AF%BC%E5%BC%B9%EF%BC%8C%E6%AC%A7%E6%B4%B2%E9%A2%86%E5%AF%BC%E4%BA%BA%E5%AF%86%E9%9B%86%E5%8F%91%E5%A3%B0",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T19:26:38+00:00",
-      "summary": "路透社12月25日消息，芬兰方面当天表示，12月23日在其领空内被击落的飞行物极有可能是一枚俄罗斯巡航导弹。这也是俄乌战争全面爆发以来，俄罗斯巡航导弹第一次在北欧和波罗的海地区遭到拦截的报告。俄方截至发稿尚未正式回应。俄罗斯驻赫尔辛基大使馆因圣诞节休馆，也未立即回应置评请求。",
-      "image": "https://s.rfi.fr/media/display/f4d4e8b0-fee6-11f1-917a-216aed18483f/w:1024/p:16x9/AP26357548312890.jpg",
       "via": "rss"
     },
     {
@@ -1319,17 +1462,6 @@
       "via": "rss"
     },
     {
-      "title": "美民主党明年1月传召赫格塞斯　调查对伊朗战争",
-      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261225-%E7%BE%8E%E6%B0%91%E4%B8%BB%E5%85%9A%E6%98%8E%E5%B9%B41%E6%9C%88%E4%BC%A0%E5%8F%AC%E8%B5%AB%E6%A0%BC%E5%A1%9E%E6%96%AF-%E8%B0%83%E6%9F%A5%E5%AF%B9%E4%BC%8A%E6%9C%97%E6%88%98%E4%BA%89",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T18:08:23+00:00",
-      "summary": "美国民主党计划明年1月在国会举行一系列针对伊朗战争的监督听证会，传召国防部长赫格塞斯（Pete Hegseth）及多名高级军事官员作证，调查特朗普（Donald Trump）政府的开战决策、军事行动、伤亡及战争开支。民主党在11月中期选举后取得国会主导权，预料将加强对政府军事政策的监督，并利用国防预算谈判限制战争经费。",
-      "image": "https://s.rfi.fr/media/display/8fc41ca4-f327-11f1-a0ef-39135063a4e7/w:1024/p:16x9/2026-11-10T140404Z-350312475-RC21LOADXIZQ-RTRMADP-3-USA-HEGSETH.jpg",
-      "via": "rss"
-    },
-    {
       "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
       "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
       "source": "New York Times",
@@ -1338,17 +1470,6 @@
       "published": "2026-12-25T17:47:16+00:00",
       "summary": "The police near where the Finnish Air Force intercepted what President Alexander Stubb of Finland said on Friday was “likely” a Russian cruise missile.",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "塞尔维亚总统大选前瞻：选民要将权力都交给学生名单",
-      "url": "https://www.rfi.fr/cn/%E5%9B%BD%E9%99%85/20261225-%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E6%80%BB%E7%BB%9F%E5%A4%A7%E9%80%89%E5%89%8D%E7%9E%BB-%E9%80%89%E6%B0%91%E8%A6%81%E5%B0%86%E6%9D%83%E5%8A%9B%E9%83%BD%E4%BA%A4%E7%BB%99%E5%AD%A6%E7%94%9F%E5%90%8D%E5%8D%95",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T17:19:13+00:00",
-      "summary": "塞尔维亚本周日举行总统选举，热门候选人是“学生名单”推举的一名前化学教授。这次总统选举的背景是12月12日一家军火厂发生原因尚未查明的大爆炸，造成至少20人死亡，数百人受伤，震惊了全国。",
-      "image": "https://s.rfi.fr/media/display/44420f76-eaf2-11f1-bd4c-81bc2b1dcd65/w:1024/p:16x9/AP26331416736252.jpg",
       "via": "rss"
     },
     {
@@ -1385,17 +1506,6 @@
       "via": "rss"
     },
     {
-      "title": "刚果（金）首都金沙萨致命洪灾 百余人遇难",
-      "url": "https://www.rfi.fr/cn/%E9%9D%9E%E6%B4%B2/20261225-%E5%88%9A%E6%9E%9C-%E9%87%91-%E9%A6%96%E9%83%BD%E9%87%91%E6%B2%99%E8%90%A8%E8%87%B4%E5%91%BD%E6%B4%AA%E7%81%BE-%E7%99%BE%E4%BD%99%E4%BA%BA%E9%81%87%E9%9A%BE",
-      "source": "法广中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T16:08:21+00:00",
-      "summary": "圣诞节前夕，刚果（金）首都遭遇暴雨袭击，已知至少115人死亡。车辆和房屋被泥浆吞没，建筑物倒塌：周五，金沙萨的搜救行动仍在继续。",
-      "image": "https://s.rfi.fr/media/display/1db865b2-007d-11f2-9fd0-93f4f5b28d02/w:1024/p:16x9/AP26358424679117.jpg",
-      "via": "rss"
-    },
-    {
       "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
       "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
       "source": "New York Times",
@@ -1404,28 +1514,6 @@
       "published": "2026-12-25T15:50:06+00:00",
       "summary": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "President Xi and a farmer: A story of wheat, family and food security",
-      "url": "https://news.cgtn.com/news/2026-12-25/President-Xi-and-a-farmer-A-story-of-wheat-family-and-food-security-1Tap9w0tXdm/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T15:16:01+00:00",
-      "summary": "A reply letter from Chinese President Xi Jinping in the summer of 2022 came as a surprise to Xu Congxiang, a large-scale grain farmer in Taihe County, east China's Anhui Province.His connection with President Xi dates back to April 2011, when the Chinese president visited Xu's village and learned about local wheat cultivation from him and other villagers.More than 11 years later, following a bumper wheat harvest in the summer of 2022, Xu wrote to President&nbsp;Xi to share his experience in grain production and his efforts to help villagers get rid of poverty. In his letter, Xu also recalled President Xi's visit in 2011 and the encouragement he had received.President Xi replied in a letter dated June 27, 2022, which coincided with Xu's 69th birthday. In the reply, President&nbsp;Xi said he was pleased to learn that Xu had reaped a bumper wheat harvest and that Xu's offspring had followed in his footsteps to work in agriculture.President&nbsp;Xi also expressed hope that large-scale grai",
-      "image": "https://news.cgtn.com/news/2026-12-25/President-Xi-and-a-farmer-A-story-of-wheat-family-and-food-security-1Tap9w0tXdm/img/517f532be2aa47b49fef8a10d7bdbcc0/517f532be2aa47b49fef8a10d7bdbcc0-1280.jpeg",
-      "via": "rss"
-    },
-    {
-      "title": "CMG program explores story behind Xi's letter to US Professor Brown",
-      "url": "https://news.cgtn.com/news/2026-12-25/CMG-program-explores-story-behind-Xi-s-letter-to-US-Professor-Brown-1Tau5clnQo8/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T15:11:45+00:00",
-      "summary": "William N. Brown, an American professor at Xiamen University in southeast China's Fujian Province, has spent more than three decades teaching, living and writing about China. Having arrived in Xiamen with his family in 1988, Brown has witnessed the country's profound changes firsthand and made it his mission to share his experiences with the world.Brown's story is featured in the second episode of China Media Group's five-episode special program, launched on December 21, which explores the stories behind letters exchanged between Chinese President Xi Jinping and people from different walks of life. The program looks at the personal stories and ideas behind these letters, offering insights into Xi's interactions with the public and his views on governance and international cooperation.Often describing himself as \"a foreign face with a Chinese heart,\" Brown has written extensively about his life in China. His efforts to introduce the country to international audiences also earned recogni",
-      "image": "https://news.cgtn.com/news/2026-12-25/CMG-program-explores-story-behind-Xi-s-letter-to-US-Professor-Brown-1Tau5clnQo8/img/0b2ec2dc8cc54a898f8aa3d3bea278d2/0b2ec2dc8cc54a898f8aa3d3bea278d2-1280.jpeg",
       "via": "rss"
     },
     {
@@ -1503,17 +1591,6 @@
       "published": "2026-12-25T12:39:59+00:00",
       "summary": "烏克蘭蘇梅附近的部隊人員向BBC表示，若俄軍顯露出準備發動攻擊的跡象，他們將毫不猶豫地採取行動。",
       "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "CPC leadership meeting stresses actions to pave way for Party congress",
-      "url": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T12:30:44+00:00",
-      "summary": "A meeting of the Communist Party of China (CPC) leadership has stressed the need to persevere in full and rigorous Party self-governance and take concrete actions to pave the way for the convening of the 21st CPC National Congress.Xi Jinping, general secretary of the CPC Central Committee, delivered an important speech while chairing a criticism and self-criticism meeting of the Political Bureau of the CPC Central Committee, held from Thursday to Friday.",
-      "image": "https://news.cgtn.com/news/2026-12-25/CPC-leadership-meeting-stresses-actions-to-pave-way-for-Party-congress-1Talu9teeIw/img/fa51dfe19e794df286552079f1d0451e/fa51dfe19e794df286552079f1d0451e-750.png",
       "via": "rss"
     },
     {
@@ -1660,17 +1737,6 @@
       "via": "rss"
     },
     {
-      "title": "Russia urges Japan to return to peaceful development",
-      "url": "https://news.cgtn.com/news/2026-12-25/Russia-urges-Japan-to-return-to-peaceful-development-1Tac98jpZUk/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T09:40:40+00:00",
-      "summary": "Russia once again called on the Japanese leadership to abandon revanchist ambitions and return to the path of peaceful development, Russian Foreign Ministry spokesperson Maria Zakharova said.At a press briefing on Thursday, Zakharova said Russia would closely monitor Japan's measures to build up its strike capabilities, strengthen military-political cooperation with non-regional \"players,\" including those from the NATO camp, and prepare to revise the pacifist provisions of its constitution, among other actions.\"We will not leave such steps without an appropriate response in our strategic planning,\" she added.Zakharova stressed the need for Tokyo to fully recognize its responsibility for the crimes committed by Japanese militarism in the 1930s and 1940s. She also expressed concern over attempts by Japanese authorities to rewrite the unsavory pages of their history to justify the country's course toward accelerated remilitarization.The historical facts surrounding the war crimes were est",
-      "image": "https://news.cgtn.com/news/2026-12-25/Russia-urges-Japan-to-return-to-peaceful-development-1Tac98jpZUk/img/77dbe5eda9f145ebb19ec900ae4cdec3/77dbe5eda9f145ebb19ec900ae4cdec3-750.png",
-      "via": "rss"
-    },
-    {
       "title": "【不端著 Podcast EP07】AI 時代，如何打獵式生存？如何去愛？｜2026 年終對談：吳曉樂 x 李大貓 x 袁長庚",
       "url": "https://theinitium.com/20261225-initium-audio-2026-year-end-talk/",
       "source": "端传媒",
@@ -1704,17 +1770,6 @@
       "via": "rss"
     },
     {
-      "title": "既非白金漢宮也非溫莎堡 英王聖誕文告為何移師海格羅夫莊園？",
-      "url": "https://www.bbc.com/zhongwen/articles/cx7vv32vpv0yo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T08:26:49+00:00",
-      "summary": "英王聖誕文告的內容仍然保密，但霍克斯通農民合唱團預計將會亮相。",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/31c2/live/d5cd15b0-0039-11f2-9235-edd8aa5f59ac.jpg",
-      "via": "rss"
-    },
-    {
       "title": "Stealth-ready? China’s Shandong appears to have left dry dock after a year-long overhaul",
       "url": "https://www.scmp.com/news/china/military/article/3379329/stealth-ready-chinas-shandong-appears-have-left-dry-dock-after-year-long-overhaul",
       "source": "SCMP",
@@ -1734,17 +1789,6 @@
       "published": "2026-12-25T08:00:00+00:00",
       "summary": "Taybeh, a Christian town in the Israeli-occupied West Bank, has become a target of intensifying violence by Jewish settlers. Residents say they live in fear.",
       "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "Eight missions on China's space agenda for 2027",
-      "url": "https://news.cgtn.com/news/2026-12-25/Eight-missions-on-China-s-space-agenda-for-2027-1Ta3uQflXhK/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T07:49:58+00:00",
-      "summary": "China plans to carry out eight spaceflight missions in 2027, including two crewed space station missions, the Chang'e-7 lunar exploration mission, a cargo resupply mission and four key test flight missions, according to the China Manned Space Agency (CMSA) on Thursday.China's space station program will include two crewed missions, Shenzhou-25 and Shenzhou-26, as well as the Tianzhou-11 cargo resupply mission in 2027.The space station will also receive the Mengzhou-1 crewed spacecraft, marking the spacecraft's maiden flight. The Qingzhou-1 cargo spacecraft will make a short-term stay at the station to comprehensively test the functions and performance of its cargo transportation system.China's lunar exploration program will include a technical verification test flight of the Long March-10 carrier rocket. The test will send a payload combination into orbit and assess the performance of the rocket's first-stage return system.The Chang'e-7 probe will be launched aboard a Long March-5 carri",
-      "image": "https://news.cgtn.com/news/2026-12-25/Eight-missions-on-China-s-space-agenda-for-2027-1Ta3uQflXhK/img/b9f3c9e7e5534679a510e356a5f63d4a/b9f3c9e7e5534679a510e356a5f63d4a-750.jpeg",
       "via": "rss"
     },
     {
@@ -1781,17 +1825,6 @@
       "via": "rss"
     },
     {
-      "title": "Tech Review 2026: China's space endeavor reaches new frontiers",
-      "url": "https://news.cgtn.com/news/2026-12-25/Tech-Review-2026-China-s-space-endeavor-reaches-new-frontiers-1T9SfyxdGWA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T06:00:12+00:00",
-      "summary": "2026 marks the 70th anniversary of the founding of China's space program. Over the past year, a series of major milestones have been achieved, from the country's space station to reusable launch vehicle technology, and from asteroid sampling to Mars exploration plans. The country is steadily reaching farther into space.International cooperation and longer duration in spaceA month into the Shenzhou-24 mission, China's human spaceflight program reached a milestone in international cooperation. Pakistani astronaut Muhammad Zeeshan Ali traveled aboard the Shenzhou-24 spacecraft to China's space station, becoming the first foreign astronaut to visit the station. During his five-day stay in orbit, Ali conducted space science experiments with Chinese crewmates and completed all scheduled tasks.Meanwhile, Chinese astronaut Zhu Yangzhu began a one-year in-orbit stay experiment, the longest such mission undertaken by a Chinese astronaut. The experiment will assess measures to safeguard crew heal",
-      "image": "https://news.cgtn.com/news/2026-12-25/Tech-Review-2026-China-s-space-endeavor-reaches-new-frontiers-1T9SfyxdGWA/img/d85dff3ef9b6473d93cf7940b01ddecf/d85dff3ef9b6473d93cf7940b01ddecf-750.jpeg",
-      "via": "rss"
-    },
-    {
       "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
       "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
       "source": "New York Times",
@@ -1822,17 +1855,6 @@
       "published": "2026-12-25T05:01:20+00:00",
       "summary": "TSMC’s offices in Hsinchu, northwestern Taiwan. The global chip giant makes the advanced semiconductors designed by Nvidia and other tech companies.",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "Weary of Disasters, Nepal’s Flood Victims Try to Rebuild. Again.",
-      "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-      "source": "New York Times",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-25T05:01:18+00:00",
-      "summary": "Many of those affected by the catastrophe in August had rebuilt their homes and lives after earthquakes more than a decade ago.",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg",
       "via": "rss"
     },
     {
@@ -1880,17 +1902,6 @@
       "via": "rss"
     },
     {
-      "title": "China’s AI in 2026: Growth, applications and global reach",
-      "url": "https://news.cgtn.com/news/2026-12-25/China-s-AI-in-2026-Growth-applications-and-global-reach-1T9QrYWKeXe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
-      "source": "CGTN",
-      "language": "en",
-      "type": "broadcast",
-      "published": "2026-12-25T04:00:06+00:00",
-      "summary": "China’s artificial intelligence (AI) industry continued to gain momentum in 2026, with rapid growth in smart terminals, humanoid robots and intelligent manufacturing.As AI applications spread across industries, Chinese robotics products also reached a growing number of overseas markets.From the introduction of dedicated customs codes for intelligent bionic and cleaning robots to changes in industrial robot imports and exports, this infographic sets out the scale, applications and global trade footprint of China's AI industry in 2026.",
-      "image": "https://news.cgtn.com/news/2026-12-25/China-s-AI-in-2026-Growth-applications-and-global-reach-1T9QrYWKeXe/img/6884cb4dfe99407fa76ac34cb80f0e7b/6884cb4dfe99407fa76ac34cb80f0e7b-1280.png",
-      "via": "rss"
-    },
-    {
       "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
       "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
       "source": "BBC中文",
@@ -1921,28 +1932,6 @@
       "published": "2026-12-25T00:33:24+00:00",
       "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access to sensitive American chip technology and sign into law new US restrictions on the export of AI chips and chipmaking equipment.The new US restrictions had been unanimously approved by Congress and prompted ⁠by the scandal involving Jensen Huang, AI chip leader Nvidia’s CEO. Continue reading...",
       "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&quality=85&auto=format&fit=max&s=d7c2747d00c45c31ded8bbf476b5eb53",
-      "via": "rss"
-    },
-    {
-      "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
-      "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T00:27:51+00:00",
-      "summary": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9c7/live/089b86c0-fb03-11f1-a65e-c357c97eeb8b.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
-      "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-25T00:22:44+00:00",
-      "summary": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
       "via": "rss"
     },
     {
@@ -2012,6 +2001,17 @@
       "via": "rss"
     },
     {
+      "title": "Welcome to \"China's North Pole\"",
+      "url": "https://newsus.cgtn.com/news/2026-12-25/Welcome-to-China-s-North-Pole--1T9mDEOzpo4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T21:07:13+00:00",
+      "summary": "See moments from this year’s winter solstice celebrations as visitors flocked to China’s Heilongjiang province, where nights last as long as 17-hours, and solstice dumplings were in plentiful supply.China’s northernmost city of Mohe is known for becoming an enchanting winter wonderland, and to enrich visitors’ trips, the scenic area rolled out a series of cultural events, including dance performances, fireworks displays and tastings of local specialties.&nbsp;So many visitors came for the solstice, the railway police stepped in to help welcome them.For more, check out our exclusive content on CGTN Now and subscribe to our weekly newsletter, The China Report.",
+      "image": "https://newsus.cgtn.com/news/2026-12-25/Welcome-to-China-s-North-Pole--1T9mDEOzpo4/img/09d0c9d87b00404885159928f0c69da5/09d0c9d87b00404885159928f0c69da5-1280.jpeg",
+      "via": "rss"
+    },
+    {
       "title": "Chinese rights lawyer freed after detention amid Christmas church restrictions",
       "url": "https://rfa.org/english/china/2026/12/24/china-arrests-lawyer-church-christmas/",
       "source": "Radio Free Asia",
@@ -2031,6 +2031,39 @@
       "published": "2026-12-24T18:59:12+00:00",
       "summary": "An exposé about slaughterhouses in Harbin, Heilongjiang province, selling pork from severely diseased and dying pigs has shocked the Chinese public, revived concerns about lax oversight of food safety, and resulted in a wave of online censorship. Less than a week after the bombshell report, the State Council Food Safety Office announced that it had placed the case under its direct supervision. It was later announced that 60 suspects in the case had been placed under “criminal coercive measures,” including 15 arrests.\nAt Reuters, Ziyi Tang, Shuyan Wang and Ryan Woo reported on the case and the intense public interest it has generated, noting that “a hashtag about the summons ranked fourth on ​the trending list on Chinese social media platform Weibo on Saturday, with more than 14 million ​views.”\n\nChinese authorities have summoned officials in the northeastern city of Harbin and ordered an investigation into the alleged illegal slaughter and sale ​of meat from sick pigs, following widesp",
       "image": "",
+      "via": "rss"
+    },
+    {
+      "title": "Sister partnership launches between China, US schools",
+      "url": "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T17:58:20+00:00",
+      "summary": "Ronald Sakolsky describes the inaugural sister school agreement between California’s West County Mandarin Immersion School and the Luoyang No. 2 Foreign Language School in China’s Henan province, as “a dream come true.”CGTN spoke with Sakolsky about next steps. Take a look.For more, check out our exclusive content on CGTN Now and subscribe to our weekly newsletter, The China Report.",
+      "image": "https://newsus.cgtn.com/news/2026-12-25/Sister-partnership-launches-between-China-US-schools-1T99QwryIG4/img/85818088bd7b41d8af421542deeee048/85818088bd7b41d8af421542deeee048-1280.jpeg",
+      "via": "rss"
+    },
+    {
+      "title": "El Niño, a warming Himalaya and the need for action",
+      "url": "https://news.cgtn.com/news/2026-12-24/El-Ni-o-a-warming-Himalaya-and-the-need-for-action-1T8I9jDsqyI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T14:25:17+00:00",
+      "summary": "Editor's note: Wei Ke is a professor at the Institute of Atmospheric Physics, Chinese Academy of Sciences. The article reflects the author's views and not necessarily those of CGTN.A powerful El Niño is approaching its peak, with effects expected to extend well into 2027. Shifting rainfall patterns and rising temperatures are compounding long-term global warming, creating acute risks in the Hindu Kush Himalaya (HKH), where glaciers, snow and permafrost sustain water supplies for nearly 2 billion people.El Niño is the warm phase of the El Niño–Southern Oscillation (ENSO), a recurring tropical Pacific climate pattern. During the event, unusually warm surface waters spread across the central and eastern equatorial Pacific, from the International Date Line towards the west coast of South America, weakening easterly trade winds, shifting tropical rainfall eastward and altering global atmospheric circulation.According to China's National Climate Centre, El Niño occurs when sea surface temper",
+      "image": "https://news.cgtn.com/news/2026-12-24/El-Ni-o-a-warming-Himalaya-and-the-need-for-action-1T8I9jDsqyI/img/87393348acbd4117a469239a6b5e6526/87393348acbd4117a469239a6b5e6526-1920.jpeg",
+      "via": "rss"
+    },
+    {
+      "title": "CGTN poll on Japanese court's ruling on Chinese embassy intrusion case",
+      "url": "https://news.cgtn.com/news/2026-12-24/CGTN-poll-on-Japanese-court-s-ruling-on-Chinese-embassy-intrusion-case-1T8QrASJTtC/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T13:59:53+00:00",
+      "summary": "The Tokyo District Court on Thursday issued a judgment in the case of a Japan Self-Defense Forces officer who intruded into the Chinese Embassy in Japan with a knife&nbsp;in March, sentencing the perpetrator to 18 months'&nbsp;imprisonment, suspended for four years.Please answer the following questions to share your views.",
+      "image": "https://news.cgtn.com/news/2026-12-24/CGTN-poll-on-Japanese-court-s-ruling-on-Chinese-embassy-intrusion-case-1T8QrASJTtC/img/f22a8416124b42aaae2eb42d24e9d17e/f22a8416124b42aaae2eb42d24e9d17e-1920.png",
       "via": "rss"
     },
     {
@@ -2064,6 +2097,28 @@
       "published": "2026-12-24T13:00:08+00:00",
       "summary": "Our favorite reviews of 2026.",
       "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/Top5-books-–-1.png",
+      "via": "rss"
+    },
+    {
+      "title": "Top legislature to advance fair-competition, state-assets rules",
+      "url": "https://news.cgtn.com/news/2026-12-24/Top-legislature-to-advance-fair-competition-state-assets-rules-1T8LHCaerRe/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T12:41:40+00:00",
+      "summary": "Chinese lawmakers will review a draft revision to the bidding law and a draft law on state-owned assets at the 14th NPC Standing Committee's 26th session from Dec. 28 to 31, with provisions aimed at fairer market competition and tighter oversight of public assets, a legislative spokesperson said Thursday.&nbsp;Shi Chunfeng, spokesperson for the Legislative Affairs Commission of the NPC Standing Committee, told a press briefing that the second-reading draft revision to the bidding law adds a dedicated chapter on supervision and management, providing for full-chain, all-domain oversight and supervision by audit and supervisory authorities.&nbsp;It bars any unit or individual from unlawfully restricting bidders or potential bidders by ownership form, organizational form or business scale, and requires fair competition reviews of bidding policies. It also requires the ongoing removal of rules and practices that violate fair competition. Tendering entities would be prohibited from setting c",
+      "image": "https://news.cgtn.com/news/2026-12-24/Top-legislature-to-advance-fair-competition-state-assets-rules-1T8LHCaerRe/img/e40532aa25264353a5c21301ad9d838d/e40532aa25264353a5c21301ad9d838d-1280.png",
+      "via": "rss"
+    },
+    {
+      "title": "China's top legislature to review draft AI law, financial bills",
+      "url": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T12:40:23+00:00",
+      "summary": "China's top legislature will consider a State Council proposal to submit a draft artificial intelligence law for deliberation at its year-end session from December 28 to 31, alongside a package of financial bills, Shi Chunfeng, spokesperson for the Legislative Affairs Commission of the National People's Congress (NPC) Standing Committee, told a press briefing on Thursday.&nbsp;Three financial items are on the agenda: the third-reading draft Financial Law, a third-reading draft revision to the banking supervision and regulation law, and a draft decision amending the Law on the People's Bank of China.&nbsp;The draft Financial Law would further strengthen protection for financial consumers and investors, clarify regulatory requirements and add provisions on financial development. It also addresses cross-border activity: overseas institutions and individuals would be barred from providing financial products or services inside China without approval, and offshore financial activities that h",
+      "image": "https://news.cgtn.com/news/2026-12-24/China-s-top-legislature-to-review-draft-AI-law-financial-bills-1T8LvEZj2mI/img/8825f37164334cdc8e8a6fa3bede7a89/8825f37164334cdc8e8a6fa3bede7a89-750.png",
       "via": "rss"
     },
     {
@@ -2155,14 +2210,80 @@
       "via": "rss"
     },
     {
-      "title": "China patrols near Sabina Shoal in push for routine presence in contested waters",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3379263/china-patrols-near-sabina-shoal-push-routine-presence-contested-waters",
-      "source": "SCMP",
+      "title": "China slams Japanese court's ruling on embassy intrusion case",
+      "url": "https://news.cgtn.com/news/2026-12-24/China-slams-Japanese-court-s-ruling-on-embassy-intrusion-case-1T8wJ6p5tg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
       "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-24T09:18:46+00:00",
-      "summary": "The Chinese coastguard has highlighted its “regular” patrols near a strategic and contested South China Sea shoal, part of Beijing’s efforts to project a routine presence in the area.\nOn its social media account on Wednesday, the China Coast Guard released an undated video of officers visiting fishing vessels anchored near Sabina Shoal in the Spratly Islands, a group known in China as the Nansha Islands.\nThe shoal is claimed by both Beijing and Manila and is called Xianbin Jiao in China and...",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/ef8958eb-2d47-4b38-ab91-537b39e4482f_f6bcab61.jpg?itok=w9Ir-pD3&v=1798103919",
+      "type": "broadcast",
+      "published": "2026-12-24T10:16:40+00:00",
+      "summary": "China on Thursday expressed strong dissatisfaction with a Japanese court ruling in the case involving a Self-Defense Forces (SDF) officer who broke into the Chinese Embassy in Japan while threatening embassy staff with a knife, urging Japan to seriously address the incident and ensure the safety of Chinese diplomatic missions and citizens in the country.The Tokyo District Court sentenced Kodai Murata to 18 months in prison, suspended for four years, on Thursday, according to reports.&nbsp;Chinese Foreign Ministry spokesperson Guo Jiakun made the responding remarks at a regular press briefing, adding that China has lodged a solemn protest with Japan.The facts of the case are clear, and the nature of the incident is extremely egregious, Guo said, noting that it exposed deep-seated problems in Japan, including the rampant influence of right-wing forces and a lack of supervision and discipline within the SDF.According to the Japanese news agency Kyodo News, Murata entered the Chinese embas",
+      "image": "https://news.cgtn.com/news/2026-12-24/China-slams-Japanese-court-s-ruling-on-embassy-intrusion-case-1T8wJ6p5tg4/img/b45010d28d3747dabca5f049921c4b17/b45010d28d3747dabca5f049921c4b17-1920.png",
+      "via": "rss"
+    },
+    {
+      "title": "A look inside a village rocked by an explosion in Shanxi",
+      "url": "https://news.cgtn.com/news/2026-12-24/A-look-inside-a-village-rocked-by-an-explosion-in-Shanxi-1T8A893LFgA/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T10:11:58+00:00",
+      "summary": "Shattered windows, damaged doors and broken glass scattered around — the impact of a chemical plant explosion can be seen across this village in Xinjiang County, Yuncheng City, north China's Shanxi Province. We take a look at the aftermath and hear from villagers who experienced the explosion.",
+      "image": "https://news.cgtn.com/news/2026-12-24/A-look-inside-a-village-rocked-by-an-explosion-in-Shanxi-1T8A893LFgA/img/7a48799be7c944079b9ada14653050c3/7a48799be7c944079b9ada14653050c3-1280.jpeg",
+      "via": "rss"
+    },
+    {
+      "title": "The first time astronaut Li Jiaying was in tears in space",
+      "url": "https://news.cgtn.com/news/2026-12-24/The-first-time-astronaut-Li-Jiaying-was-in-tears-in-space-1T7nKlcp0sw/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T10:07:06+00:00",
+      "summary": "What moved Li Jiaying, the first astronaut from Hong Kong SAR, to tears while she was in Tiangong, China's space station? The answer has to do with prepping for a special live class with young people on Earth.The night before the “Tiangong Class,” Li read letters written to her by young people from Hong Kong and Macao. She said that as she read their words, her emotions welled up.On Wednesday, Li Jiaying made her first public appearance since coming back to Earth in late November. She stayed 189 days in space.",
+      "image": "https://news.cgtn.com/news/2026-12-24/The-first-time-astronaut-Li-Jiaying-was-in-tears-in-space-1T7nKlcp0sw/img/001cbba68d084032b9d3e56af38ee36d/001cbba68d084032b9d3e56af38ee36d-1280.png",
+      "via": "rss"
+    },
+    {
+      "title": "Chemical plant explosion in Shanxi leaves five workers missing",
+      "url": "https://news.cgtn.com/news/2026-12-24/Chemical-plant-explosion-in-Shanxi-leaves-five-workers-missing-1T8wwJwkoso/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T10:05:20+00:00",
+      "summary": "An explosion occurred at Dexin Chemical Company in Xinjiang County, Yuncheng City, Shanxi Province, at around 10:10 p.m. on December 23. According to preliminary information from the county's emergency management bureau, 15 workers were on duty at the time. Nine were rescued, while six were initially reported missing. One of the six has since been found with minor injuries. Five workers remain missing, and rescue operations are ongoing.",
+      "image": "https://news.cgtn.com/news/2026-12-24/Chemical-plant-explosion-in-Shanxi-leaves-five-workers-missing-1T8wwJwkoso/img/b90f4e9b34b2448ba13dbdae8a37b661/b90f4e9b34b2448ba13dbdae8a37b661-1280.jpeg",
+      "via": "rss"
+    },
+    {
+      "title": "China lodges dissatisfaction over Japan's verdict for embassy intruder",
+      "url": "https://news.cgtn.com/news/2026-12-24/China-lodges-dissatisfaction-over-Japan-s-verdict-for-embassy-intruder-1T8wmAteXwQ/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T10:03:09+00:00",
+      "summary": "China has expressed strong dissatisfaction with Japan after a former member of the Japan Ground Self-Defense Force (GSDF) received a suspended sentence after forcing his way into the Chinese Embassy in Tokyo armed with a knife.The Tokyo District Court on Thursday sentenced Kodai Murata to 18 months in prison, suspended for four years, over the March 24 intrusion in which he scaled a barbed-wire wall, threatened to kill Chinese diplomatic personnel and was later dismissed from the GSDF.Chinese Foreign Ministry spokesperson Guo Jiakun said on Thursday that China urged Tokyo to provide a responsible account, saying such incidents threatened the security of its embassies and consulates.&nbsp;",
+      "image": "https://news.cgtn.com/news/2026-12-24/China-lodges-dissatisfaction-over-Japan-s-verdict-for-embassy-intruder-1T8wmAteXwQ/img/042f56d1b83c46f8875d1d0131cc49bb/042f56d1b83c46f8875d1d0131cc49bb-750.png",
+      "via": "rss"
+    },
+    {
+      "title": "China urges US to work with China to maintain stable trade ties",
+      "url": "https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T10:01:45+00:00",
+      "summary": "Chinese Foreign Ministry on Thursday called on the United States to work with China to maintain the stable development of bilateral economic and trade relations.Foreign Ministry spokesperson Guo Jiakun made the remarks at a regular press briefing in response to a question about the extension of the implementation of the joint arrangements reached during China-US economic and trade talks in Kuala Lumpur.China hopes the United States will work in the same direction with China and jointly implement the important consensus reached by the two countries' heads of state, Guo said.&nbsp;He urged the US side to stop pursuing erroneous measures that seriously undermine China's interests and cooperation between the two countries, and to maintain the stable development of China-US economic and trade relations.&nbsp;",
+      "image": "https://news.cgtn.com/news/2026-12-24/China-urges-US-to-work-with-China-to-maintain-stable-trade-ties-1T8x7Oj4T1m/img/af157e43cb6147fcacc1f7363abadc5e/af157e43cb6147fcacc1f7363abadc5e-1280.png",
+      "via": "rss"
+    },
+    {
+      "title": "Altay: Where ancient skiing heritage meets modern winter adventures",
+      "url": "https://news.cgtn.com/news/2026-12-24/Altay-Where-ancient-skiing-heritage-meets-modern-winter-adventures-1T8znVfzg3e/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "source": "CGTN",
+      "language": "en",
+      "type": "broadcast",
+      "published": "2026-12-24T09:51:07+00:00",
+      "summary": "Known as one of the birthplaces of human skiing, Altay is breathing new life into its traditions while expanding its winter tourism offerings. From traditional fur skiing to exciting snow activities, the region is attracting visitors from across China and showcasing the growing appeal of the country's ice and snow economy.",
+      "image": "https://news.cgtn.com/news/2026-12-24/Altay-Where-ancient-skiing-heritage-meets-modern-winter-adventures-1T8znVfzg3e/img/54956fe734aa42f785e01474bef96627/54956fe734aa42f785e01474bef96627-1280.jpeg",
       "via": "rss"
     },
     {
@@ -2210,146 +2331,14 @@
       "via": "rss"
     },
     {
-      "title": "Bangladesh orders J-10CE fighters in boost for Chinese military aircraft exports",
-      "url": "https://www.scmp.com/news/china/military/article/3379248/bangladesh-buy-j-10ce-fighters-boost-chinese-military-aircraft-exports",
-      "source": "SCMP",
-      "language": "en",
-      "type": "newspaper",
-      "published": "2026-12-24T08:02:33+00:00",
-      "summary": "Bangladesh is set to join Pakistan and Uzbekistan in operating China’s J-10CE multi-role fighters after signing an agreement to acquire what local media reported would be 20 of the jets, marking another breakthrough for Beijing in the global market for advanced combat aircraft.\nThe government-to-government agreement was signed on Thursday between the Bangladesh Air Force and China National Aero-Technology Import and Export Corporation (CATIC) at the air force’s headquarters in Dhaka,...",
-      "image": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/24/9777b245-8c09-4594-9caa-883ec73aa311_011ad0f5.jpg?itok=oziz--pK&v=1798099352",
-      "via": "rss"
-    },
-    {
-      "title": "$2.5 Billion Data Center Proposal in Nepal’s Mountains Invites Scrutiny",
-      "url": "https://thediplomat.com/2026/12/2-5-billion-data-center-proposal-in-nepals-mountains-invites-scrutiny/",
-      "source": "The Diplomat",
-      "language": "en",
-      "type": "journal",
-      "published": "2026-12-24T06:16:00+00:00",
-      "summary": "The data centers – to be built by an American company – would sit right next door to China.",
-      "image": "https://images.thediplomat.com/v1/td-list-l-2/2025/06/thediplomat_2025-06-25-052333.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "India in 2026: Despite Sparks of Popular Discontent, Modi’s BJP Expanded Power",
-      "url": "https://thediplomat.com/2026/12/india-in-2026-despite-sparks-of-popular-discontent-modis-bjp-expanded-power/",
-      "source": "The Diplomat",
-      "language": "en",
-      "type": "journal",
-      "published": "2026-12-24T05:48:00+00:00",
-      "summary": "Even as economic insecurity and poor employment prospects fueled one of the most remarkable youth uprisings of Narendra Modi’s tenure, his BJP conquered new territories.",
-      "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/10/thediplomat_2026-10-13-141907.jpeg",
-      "via": "rss"
-    },
-    {
-      "title": "How Closely Will President Dissanayake Tie Sri Lanka’s Economy to India’s?",
-      "url": "https://thediplomat.com/2026/12/how-closely-will-president-dissanayake-tie-sri-lankas-economy-to-indias/",
-      "source": "The Diplomat",
-      "language": "en",
-      "type": "journal",
-      "published": "2026-12-24T05:32:00+00:00",
-      "summary": "He has been invited as chief guest at India’s Republic Day Parade. Will the two sides sign a free trade agreement with far-reaching implications for India during that visit?",
-      "image": "https://images.thediplomat.com/v1/td-list-l-2/2026/09/thediplomat_2026-09-21-184728.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "How a Piece of Sandpaper Roughed Up Australia’s Self-Image",
-      "url": "https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/",
-      "source": "Foreign Policy",
-      "language": "en",
-      "type": "journal",
-      "published": "2026-12-24T05:01:53+00:00",
-      "summary": "The national cricket team was caught out eight years ago—so why won’t this scandal go away?",
-      "image": "https://foreignpolicy.com/wp-content/uploads/2026/12/Cricket-Illo-V2.png",
-      "via": "rss"
-    },
-    {
-      "title": "图片中的2026年",
-      "url": "https://cn.nytimes.com/world/20261223/year-in-pictures/?utm_source=RSS",
-      "source": "纽约时报中文",
-      "language": "zh",
-      "type": "newspaper",
-      "published": "2026-12-24T04:58:32+00:00",
-      "summary": "在世界各地记录战争、抗议活动和自然灾害的摄影记者令我们得以窥见震撼世界的动荡与暴力，也带我们经历狂欢时刻和令人心生敬畏的瞬间。这些是定义了这一年的影像。                    Kenny Holston/The New York Times",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "时报旅行版编辑部精选：2026年最爱旅游目的地",
-      "url": "https://cn.nytimes.com/travel/20261224/best-places-trips-vacations-2026/?utm_source=RSS",
-      "source": "纽约时报中文",
-      "language": "zh",
-      "type": "newspaper",
-      "published": "2026-12-24T04:52:53+00:00",
-      "summary": "一趟精彩的横跨美国之旅、一个在北欧度过的凉爽夏天、一次在韩国济州岛的难忘徒步……时报旅行版的记者和编辑回顾了2026年最令他们难忘的平凡和非凡之旅。                                        我们夏季旅行中的风景：意大利里维埃拉的韦尔纳扎、优胜美地国家公园的半圆丘、连接奥斯陆市的水道。",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "美中同意貿易休戰期再延六個月",
-      "url": "https://www.bbc.com/zhongwen/articles/cq999rnd4j7eo/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "language": "zh",
-      "type": "broadcast",
-      "published": "2026-12-24T03:45:14+00:00",
-      "summary": "美國與中國同意延長貿易休戰半年至明年7月，暫避關稅升級。白宮同時權衡國會晶片出口限制法案。中國揚言反制美國國會最新晶片禁令",
-      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "via": "rss"
-    },
-    {
-      "title": "In India’s Sensitive Frontier, Ladakh Voters Push Back against Central Control",
-      "url": "https://www.asiasentinel.com/p/india-ladakh-voters-push-back-central-government",
-      "source": "Asia Sentinel",
-      "language": "en",
-      "type": "journal",
-      "published": "2026-12-24T02:10:06+00:00",
-      "summary": "By: Majid MaqboolThe recently held elections in the high-altitude Himalayan territory of Ladakh, in which voters braved sub-zero temperatures and snowfall for a record 71.85 percent turnout, dealt a landmark defeat to Prime Minister Narendra Modi&#8217;s Bharatiya Janata Party (BJP).This was the first time polls were held simultaneously across eight Ladakh Au&#8230;\n      \n          \n              Read more",
-      "image": "https://substackcdn.com/image/fetch/$s_!FEgG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1cf3d18-4a9a-4813-aaf9-61197eec8b98_2048x1366.jpeg",
-      "via": "rss"
-    },
-    {
-      "title": "原神风特攻队队员去世，曾出版回忆录称“被诱骗去自杀”",
-      "url": "https://cn.nytimes.com/obits/20261224/kazuo-odachi-dead/?utm_source=RSS",
-      "source": "纽约时报中文",
-      "language": "zh",
-      "type": "newspaper",
-      "published": "2026-12-24T01:58:46+00:00",
-      "summary": "大馆和夫曾执行七次神风特攻队自杀任务均幸存生还，他在回忆录中写道，自己“从未真正怀揣过为日本捐躯之类的崇高念头”，他和战友们“没有一个人会自己决定去死”。                    Noriko Hayashi for The New York Times                    青少年时期身着制服的海军飞行员大馆和夫。",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "美国企业担心中国会再次切断稀土供应",
-      "url": "https://cn.nytimes.com/business/20261224/us-manufacturers-rare-earths-china/?utm_source=RSS",
-      "source": "纽约时报中文",
-      "language": "zh",
-      "type": "newspaper",
-      "published": "2026-12-24T01:54:27+00:00",
-      "summary": "美国国会通过收紧芯片出口的法案，让美中之间脆弱的贸易休战面临考验。北京威胁若该法案正式成为法律将“予以反制”，一些美国企业担忧中国可能会再次切断稀土供应。                    Maxim Shemetov/Reuters                    中国国家博物馆展出的稀土材料。美国制造商正在落实替代来源，以应对中国可能切断稀土和磁体出口的情况。",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "美中将贸易休战期延长至明年7月",
-      "url": "https://cn.nytimes.com/business/20261224/us-china-trade-truce-extended/?utm_source=RSS",
-      "source": "纽约时报中文",
-      "language": "zh",
-      "type": "newspaper",
-      "published": "2026-12-24T00:49:19+00:00",
-      "summary": "美国官员表示，将把两国贸易休战协议延长至7月10日，以避免“给经济造成不必要的干扰”。中国尚未证实休战延期，但北京方面此前一直在推动延长该协议。                    Haiyun Jiang/The New York Times                    去年，特朗普总统与中国国家主席习近平在韩国釜山会晤，双方就达成贸易停火协议达成一致。",
-      "image": "",
-      "via": "rss"
-    },
-    {
-      "title": "China, Belarus agree to push forward bilateral security cooperation",
-      "url": "https://news.cgtn.com/news/2026-12-24/China-Belarus-agree-to-push-forward-bilateral-security-cooperation-1T7SX4E1FbW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
+      "title": "China, US agree to extend Kuala Lumpur trade agreement to July 2027",
+      "url": "https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=China",
       "source": "CGTN",
       "language": "en",
       "type": "broadcast",
-      "published": "2026-12-24T00:31:06+00:00",
-      "summary": "China and Belarus held their first meeting of bilateral security consultation mechanism on Wednesday in Sanya, south China's Hainan Province, reaching consensus to further promote bilateral security cooperation.Chen Wenqing, a member of the Political Bureau of the Communist Party of China (CPC) Central Committee and head of the Commission for Political and Legal Affairs of the CPC Central Committee, met with State Secretary of the Security Council of Belarus Alexander Volfovich on Tuesday. They co-chaired the meeting and signed a memorandum of understanding on cooperation on Wednesday.Chen said under the strategic guidance of the two heads of state, the two sides have forged a pragmatic and efficient cooperation partnership in the security field, yielding fruitful results.\"The establishment of the China-Belarus security consultation mechanism marks a new height in bilateral security cooperation and will surely promote its high-standard and high-quality development,\" he said.Chen said C",
-      "image": "https://news.cgtn.com/news/2026-12-24/China-Belarus-agree-to-push-forward-bilateral-security-cooperation-1T7SX4E1FbW/img/50a2691c3e644419b9a9df0da683544d/50a2691c3e644419b9a9df0da683544d-750.png",
+      "published": "2026-12-24T08:11:28+00:00",
+      "summary": "China and the United States have agreed to extend the implementation of joint arrangements reached during their economic and trade consultations in Kuala Lumpur from January 10, 2027, to July 10, 2027, China's Ministry of Commerce announced on Thursday.Under the strategic guidance of the important consensus reached by the two heads of state at their meeting in Miami, the economic and trade teams of the two sides agreed on the extension through consultations, the ministry said.The two heads of state confirmed the joint arrangements at their meeting in Busan, the Republic of Korea, in October 2025.The two sides will issue relevant announcements on the implementation of the extension in due course in accordance with their respective domestic procedures, the ministry said.It said the two sides will continue to maintain constructive communication through the China-US economic and trade consultation mechanism and jointly promote the steady development of bilateral economic and trade relation",
+      "image": "https://news.cgtn.com/news/2026-12-24/China-US-agree-to-extend-Kuala-Lumpur-trade-agreement-to-July-2027-1T8f6BssnHW/img/d80a29fb0ef743cebc309e6147337a5a/d80a29fb0ef743cebc309e6147337a5a-750.png",
       "via": "rss"
     }
   ]
